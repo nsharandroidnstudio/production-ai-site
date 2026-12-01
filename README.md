@@ -28,3 +28,18 @@ Open `index.html` in a browser, or from this folder run:
 ```bash
 python3 -m http.server 8080
 ```
+
+## Brand
+
+AI קל (AI Kal) uses one palette and type system across `index.html`, `he.html` and `privacy.html`, all driven by the tokens at the top of `styles.css`:
+
+| Token | Hex | Use |
+|---|---|---|
+| ink | `#1A1D3A` | text, footer |
+| primary (indigo) | `#3A5FD0` | buttons, links, tagline |
+| lilac | `#B9A6FF` | brand accent, chips, mark |
+| sky | `#7CB8FF` | secondary accent |
+| mint | `#A8EBD2` | highlight underline |
+| surface | `#F8FAFF` | page background |
+
+Fonts: Rubik (headings, wordmark) and Heebo (body) from Google Fonts. The logo mark is `img/ai-kal-mark.svg` (also the favicon). To add analytics, put the tracking script tag where the comment in each page's `<head>` says so.
