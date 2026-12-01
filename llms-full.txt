@@ -95,6 +95,14 @@ Heading: שמונה דברים שהצ'אט שלכם כבר יודע לעשות
 - Gems ו-GPTs — צ'אט עם הוראות קבועות, לכל תפקיד שצריך. (Gemini · ChatGPT)
 - Claude Code — בונה אתרים ואפליקציות קטנות, מתיאור במילים. (Claude)
 
+### חמשת הרילז הכי נצפים (https://nsharandroidnstudio.github.io/production-ai-site/#reels)
+הרילז שהכי הרבה אנשים ראו ב-@kal.ai.4u באינסטגרם (https://www.instagram.com/kal.ai.4u/). מספרים נכון ל-1 בדצמבר 2026; צפיות לפי נתוני אינסטגרם.
+1. דאשבורד הוצאות שמתעדכן לבד מהבנק ומהאשראי — 1,902 צפיות, 25 לייקים, 72 תגובות, פורסם 2026-11-23: https://www.instagram.com/reel/DgFxm0jmStk/
+2. סקיל בקלוד שמצא שמלה באיטליה — 1,592 צפיות, 39 לייקים, 13 תגובות, פורסם 2026-10-10: https://www.instagram.com/reel/DeUc0dboCXl/
+3. GTA 6 לא מלא ב-ChatGPT, בדיוק הפוך — 1,561 צפיות, 20 לייקים, 2 תגובות, פורסם 2026-11-29: https://www.instagram.com/reel/DgVR-ehR9Ge/
+4. Grok Bot מתקשר ללקוחות במקומכם — 437 צפיות, 11 לייקים, 1 תגובות, פורסם 2026-11-25: https://www.instagram.com/reel/DgLKQAzqGBo/
+5. Claude Whiteboards: לוח חכם בתוך קלוד — 400 צפיות, 17 לייקים, 12 תגובות, פורסם 2026-11-21: https://www.instagram.com/reel/DgA94tjEb7y/
+
 ### מי אנחנו (https://nsharandroidnstudio.github.io/production-ai-site/#about)
 דניאל וניר. אנחנו עובדים עם AI כל יום, ומסבירים אותו כמו שהיינו מסבירים להורים שלנו: לאט, בפשטות, ועם דוגמה מהחיים.
 - דניאל נחמן, מנהל מוצר AI. השיק יותר מ-20 מוצרי AI. אוהב לקחת דבר מסובך ולהפוך אותו לשלושה צעדים. LinkedIn: https://www.linkedin.com/in/daniel-nahman-990b09152
