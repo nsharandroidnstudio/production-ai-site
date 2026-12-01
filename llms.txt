@@ -17,6 +17,7 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 - [מה מציק לכם היום? (everyday problems)](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Nine three-step solutions, filterable by home, money, study, family, and work.
 - [איך זה עובד](https://nsharandroidnstudio.github.io/production-ai-site/#how): Pick a recurring problem, learn the matching feature, set it up once.
 - [מה מסתתר בצ'אט (hidden chat features)](https://nsharandroidnstudio.github.io/production-ai-site/#tools): Projects, scheduled tasks, Skills, Artifacts, Cowork, Notebooks (NotebookLM), Gems and GPTs, Claude Code. Also covered in the how-tos: Grok Automations.
+- [חמשת הרילז הכי נצפים (top Instagram Reels)](https://nsharandroidnstudio.github.io/production-ai-site/#reels): The five most-viewed Reels from @kal.ai.4u with view counts (as of 2026-12-01), each linking to Instagram.
 - [מי אנחנו](https://nsharandroidnstudio.github.io/production-ai-site/#about): Daniel Nahman and Nir Sharon.
 - [לארגונים ולקהילות](https://nsharandroidnstudio.github.io/production-ai-site/#orgs): 45-minute lecture, half-day hands-on workshop, and deeper workshops on AI agents, MCP, and RAG for technical teams.
 - [דברו איתנו](https://nsharandroidnstudio.github.io/production-ai-site/#contact): Email contact for groups or video-topic requests.
@@ -35,7 +36,8 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 
 ## YouTube
 
-- [AI קל on YouTube (@kal.ai.4u)](https://www.youtube.com/@kal.ai.4u): The Hebrew video channel. Channel ID: `UCvpu-wEnJoabzxN_hppQcaQ` ([channel URL](https://www.youtube.com/channel/UCvpu-wEnJoabzxN_hppQcaQ)). An Instagram account is mentioned in the privacy policy, but no Instagram URL is published on the site.
+- [AI קל on YouTube (@kal.ai.4u)](https://www.youtube.com/@kal.ai.4u): The Hebrew video channel. Channel ID: `UCvpu-wEnJoabzxN_hppQcaQ` ([channel URL](https://www.youtube.com/channel/UCvpu-wEnJoabzxN_hppQcaQ)).
+- [AI קל on Instagram (@kal.ai.4u)](https://www.instagram.com/kal.ai.4u/): Short Hebrew Reels, same topics as the YouTube channel.
 
 ## Videos (self-hosted; also embedded on he.html)
 
