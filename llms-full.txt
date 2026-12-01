@@ -4,13 +4,14 @@ Source of truth: the live static pages at https://nsharandroidnstudio.github.io/
 
 Site: https://nsharandroidnstudio.github.io/production-ai-site/
 Repository: https://github.com/nsharandroidnstudio/production-ai-site
+YouTube: https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ)
 Contact (channel): simpleai339@gmail.com
 Contact (people): daniel.nahman@gmail.com, nshar1999@gmail.com
 Creators: Daniel Nahman (דניאל נחמן), AI product manager; Nir Sharon (ניר שרון), AI engineer.
 
 The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only filters cards, toggles the mobile menu, copies email addresses, and adds small animations. All how-to text is in the HTML.
 
-There is no custom domain and no CNAME in this repo. A YouTube channel and an Instagram account are mentioned in the privacy policy as destinations for the internal "kal publish" app, but the site does not publish a channel URL, video ID, or Instagram handle.
+There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). An Instagram account is mentioned in the privacy policy as a destination for the internal "kal publish" app, but no Instagram URL is published on the site.
 
 ---
 
@@ -119,9 +120,9 @@ Updated 10 November 2026 (עודכן ב־10 בנובמבר 2026).
 
 Hebrew summary: AI קל הוא ערוץ של דניאל נחמן וניר שרון, עם סרטונים קצרים בעברית על בינה מלאכותית. לשאלות: simpleai339@gmail.com.
 האתר: אין טפסים, אין עוגיות ואין כלי מעקב או סטטיסטיקה. הגופנים נטענים מ־Google Fonts. מיילים משמשים רק כדי לענות.
-kal publish: כלי פנימי שמעלה את הסרטונים של AI קל לערוץ היוטיוב ולחשבון האינסטגרם של AI קל בלבד. מ־YouTube היא מבקשת הרשאות העלאה וקריאת פרטי הערוץ בחשבון של הערוץ בלבד. אין איסוף מידע על צופים. אסימון ההתחברות נשמר מוצפן ב-AWS. השימוש ב-Google APIs עומד ב-Google API Services User Data Policy, כולל Limited Use.
+kal publish: כלי פנימי שמעלה את הסרטונים של AI קל לערוץ היוטיוב (https://www.youtube.com/@kal.ai.4u, מזהה UCvpu-wEnJoabzxN_hppQcaQ) ולחשבון האינסטגרם של AI קל בלבד. מ־YouTube היא מבקשת הרשאות העלאה וקריאת פרטי הערוץ בחשבון של הערוץ בלבד. אין איסוף מידע על צופים. אסימון ההתחברות נשמר מוצפן ב-AWS. השימוש ב-Google APIs עומד ב-Google API Services User Data Policy, כולל Limited Use.
 
-English (on the same page): AI Kal (AI קל) is a Hebrew channel about AI by Daniel Nahman and Nir Sharon. The website has no forms, cookies, or analytics. kal publish is an internal tool that uploads AI Kal's own videos to AI Kal's own YouTube channel and Instagram account, and nowhere else.
+English (on the same page): AI Kal (AI קל) is a Hebrew channel about AI by Daniel Nahman and Nir Sharon. The website has no forms, cookies, or analytics. kal publish is an internal tool that uploads AI Kal's own videos to AI Kal's own YouTube channel (https://www.youtube.com/@kal.ai.4u, channel ID UCvpu-wEnJoabzxN_hppQcaQ) and Instagram account, and nowhere else.
 
 ---
 
@@ -158,7 +159,7 @@ Hero: מביאים AI לעבוד בפרודקשן. הרצאות, סרטונים,
 - סוכני קוד ולולאות אוטונומיות (הרצאה): איך סוכנים קוראים, עורכים ומשפרים קוד לבד, ואיך מכניסים אותם לעבודה בצוות.
 
 ### הסרטונים שלנו (https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos)
-Self-hosted MP4s (no YouTube links on the page). Durations measured from the files in the repo:
+Self-hosted MP4s on this page; the same channel also publishes on YouTube at https://www.youtube.com/@kal.ai.4u. Durations measured from the files in the repo:
 
 - מה זה MCP? — איך תקן אחד מחבר כלים לכל סוכן AI.
   https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-explained.mp4 (poster: https://nsharandroidnstudio.github.io/production-ai-site/posters/mcp-explained.jpg, about 55 seconds)

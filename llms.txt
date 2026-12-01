@@ -2,7 +2,7 @@
 
 > Short, plain-language Hebrew guides and videos that show how everyday features in ChatGPT, Claude, Gemini, and Grok solve everyday problems. Created by Daniel Nahman (AI product manager) and Nir Sharon (AI engineer).
 
-AI קל ("AI Kal", Hebrew for "AI made easy") is a static, right-to-left Hebrew site. There is no English homepage. Contact: simpleai339@gmail.com, or daniel.nahman@gmail.com and nshar1999@gmail.com.
+AI קל ("AI Kal", Hebrew for "AI made easy") is a static, right-to-left Hebrew site. There is no English homepage. YouTube channel: [https://www.youtube.com/@kal.ai.4u](https://www.youtube.com/@kal.ai.4u) (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Contact: simpleai339@gmail.com, or daniel.nahman@gmail.com and nshar1999@gmail.com.
 
 Preferred entry points for agents: this file, [https://nsharandroidnstudio.github.io/production-ai-site/llms-full.txt](https://nsharandroidnstudio.github.io/production-ai-site/llms-full.txt), and the homepage HTML (content is in the document, not rendered only by JavaScript).
 
@@ -33,9 +33,13 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 - [סיכום בוקר רק על מה שחשוב לכם](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Grok Automation that sends a short morning briefing.
 - [דף נחיתה לעסק או לקייטנה, בלי מתכנת](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Claude Code builds a small site from a description.
 
-## Videos (self-hosted; embedded on he.html only)
+## YouTube
 
-These files are in the repo and on the live site. No YouTube or Instagram URLs are published on the site.
+- [AI קל on YouTube (@kal.ai.4u)](https://www.youtube.com/@kal.ai.4u): The Hebrew video channel. Channel ID: `UCvpu-wEnJoabzxN_hppQcaQ` ([channel URL](https://www.youtube.com/channel/UCvpu-wEnJoabzxN_hppQcaQ)). An Instagram account is mentioned in the privacy policy, but no Instagram URL is published on the site.
+
+## Videos (self-hosted; also embedded on he.html)
+
+These MP4s are in the repo and on the live site. Short Hebrew videos also go to the YouTube channel above.
 
 - [מה זה MCP?](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — How one standard connects tools to any AI agent. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-explained.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-explained.mp4)
 - [איך סוכן בוחר כלי](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — Tool schemas, and why descriptions matter. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-tool-schema.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-tool-schema.mp4)
