@@ -1,0 +1,195 @@
+# AI קל (AI Kal) — full text for language models
+
+Source of truth: the live static pages at https://nsharandroidnstudio.github.io/production-ai-site/ (retrieved and transcribed from the repository that deploys that site). Content is Hebrew unless noted. Do not invent additional URLs, social accounts, or company names that are not listed here.
+
+Site: https://nsharandroidnstudio.github.io/production-ai-site/
+Repository: https://github.com/nsharandroidnstudio/production-ai-site
+YouTube: https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ)
+Contact (channel): simpleai339@gmail.com
+Contact (people): daniel.nahman@gmail.com, nshar1999@gmail.com
+Creators: Daniel Nahman (דניאל נחמן), AI product manager; Nir Sharon (ניר שרון), AI engineer.
+
+The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only filters cards, toggles the mobile menu, copies email addresses, and adds small animations. All how-to text is in the HTML.
+
+There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). An Instagram account is mentioned in the privacy policy as a destination for the internal "kal publish" app, but no Instagram URL is published on the site.
+
+---
+
+## Homepage — https://nsharandroidnstudio.github.io/production-ai-site/
+
+Title: AI קל · בינה מלאכותית לבעיות של כל יום
+Description: סרטונים קצרים בעברית שמראים איך הפיצ'רים החזקים של ChatGPT, Claude ו-Gemini פותרים בעיות של כל יום. בגובה העיניים, עם דניאל וניר.
+
+### Hero
+סרטונים קצרים · בעברית · בגובה העיניים
+בינה מלאכותית לבעיות של כל יום
+אתם כבר מדברים עם הצ'אט. אנחנו מראים מה עוד מסתתר בו: משימות שרצות לבד, פרויקטים שזוכרים הכל, וכלים שנבנים בשבילכם. בלי מילים מסובכות.
+Trust line: לא צריך להבין בטכנולוגיה · עם הצ'אט שכבר יש לכם · דקה לכל פתרון
+
+### מה מציק לכם היום? (https://nsharandroidnstudio.github.io/production-ai-site/#problems)
+בחרו נושא ופתחו כרטיס. בכל פתרון יש פיצ'ר אחד שכנראה עוד לא ניסיתם. Nine solutions, filterable: הכל, בית, כסף, לימודים, משפחה, עבודה.
+
+1. בית — משימה מתוזמנת (ChatGPT / Claude)
+   Title: רשימת קניות ותפריט לשבוע, כל שבוע מחדש
+   What: משימה מתוזמנת: הצ'אט עושה משהו בשבילכם בשעה קבועה, בלי שתבקשו שוב.
+   Steps: כותבים פעם אחת מה אתם אוכלים: צמחוני, ילדים קטנים, תקציב. מבקשים: כל חמישי ב-9:00 תכין תפריט לשבוע ורשימת קניות לפי מחלקות. כל חמישי מגיעה התראה עם רשימה מוכנה לסופר.
+
+2. לימודים — NotebookLM
+   Title: מבחן מחר וכל החומר מפוזר בצילומים
+   What: מחברת (NotebookLM) לומדת רק מהחומרים שהעליתם, ולא ממציאה מהאינטרנט.
+   Steps: מעלים למחברת את הצילומים, הסיכומים והמצגות מהכיתה. מבקשים סקירה קולית, מעין פודקאסט קצר שאפשר לשמוע באוטובוס. מבקשים בוחן תרגול, ובודקים מה עוד לא יושב.
+
+3. כסף — Claude Cowork
+   Title: קבלות, חשבונות ואחריות שמפוזרים בכל המחשב
+   What: Cowork נותן ל-Claude לעבוד ישירות על הקבצים במחשב שלכם, באישור שלכם.
+   Steps: פותחים את Cowork באפליקציה של Claude ובוחרים את תיקיית ההורדות. מבקשים: תמיין את הקבלות לתיקיות לפי חודש, ותבנה טבלת הוצאות. מקבלים תיקיות מסודרות וקובץ אקסל, בלי לגרור קובץ אחד.
+
+4. משפחה — Projects (ChatGPT / Claude)
+   Title: בר מצווה, שיפוץ או חתונה, ואלף פרטים בראש
+   What: פרויקט זוכר את כל החומרים וההחלטות, בכל שיחה חדשה שפותחים בתוכו.
+   Steps: פותחים פרויקט בשם האירוע ומעלים הצעות מחיר, רשימת מוזמנים ותקציב. כל שאלה נשאלת בתוך הפרויקט, בלי להסביר הכל מההתחלה. פעם בשבוע שואלים: מה עוד לא סגרנו, ומה הכי דחוף?
+
+5. כסף — Claude Artifacts
+   Title: מחשבון תקציב משפחתי שבאמת משתמשים בו
+   What: Artifact הוא כלי אמיתי שנבנה בתוך השיחה: מחשבון, טבלה או משחק, עם קישור לשיתוף.
+   Steps: מבקשים: תבנה לי מחשבון תקציב חודשי, עם הכנסות, הוצאות קבועות וחיסכון. ממלאים את המספרים ישר בכלי שנבנה, בלי אקסל. משתפים קישור עם בן או בת הזוג, ומעדכנים יחד.
+
+6. עבודה — Claude Skills
+   Title: כותבים את אותו סוג הודעה שוב ושוב
+   What: סקיל הוא מתכון קבוע: מלמדים את Claude פעם אחת, והוא עושה את זה ככה תמיד.
+   Steps: מראים ל-Claude 2-3 הצעות מחיר טובות שכתבתם, ומבקשים לשמור את הסגנון כסקיל. מעכשיו כותבים רק: הצעת מחיר לדנה, צילומי משפחה, שעתיים. ההצעה יוצאת במבנה, בטון ובמחירים שלכם, בכל פעם.
+
+7. לימודים — Gemini Gem
+   Title: מורה פרטי שלא נותן לילד את התשובה
+   What: Gem הוא צ'אט עם הוראות קבועות, שאפשר לפתוח מחדש בכל פעם.
+   Steps: יוצרים Gem בשם המורה של נועה. כותבים לו: את מורה סבלנית. לא נותנת תשובות, רק שואלת שאלות שמובילות אליהן. הילד פותח את ה-Gem בכל שיעורי בית, והמורה תמיד באותו טון.
+
+8. בית — Grok Automations
+   Title: סיכום בוקר רק על מה שחשוב לכם
+   What: אוטומציה מריצה בקשה קבועה בשעה שבחרתם, ושולחת לכם את התוצאה.
+   Steps: יוצרים אוטומציה חדשה ב-Grok. כותבים: כל בוקר ב-7:00, חמש שורות על מה שקרה בעיר שלי ובנושאים שאני עוקב אחריהם. קוראים סיכום קצר עם הקפה, במקום לגלול חצי שעה.
+
+9. עבודה — Claude Code
+   Title: דף נחיתה לעסק או לקייטנה, בלי מתכנת
+   What: Claude Code בונה אתרים ואפליקציות קטנות בשבילכם, ואפשר לעבוד איתו מתוך האפליקציה.
+   Steps: מתארים במילים: דף אחד לקייטנת קיץ, עם תמונות, מחירים וטופס הרשמה. מסתכלים על התוצאה ומבקשים שינויים כמו מעצב: יותר צבעוני, כפתור גדול יותר. מבקשים לעלות לאוויר, ומקבלים קישור לשלוח בקבוצה.
+
+Note on the homepage: "כל שבוע אנחנו מוסיפים פתרון חדש בסרטון. יש לכם בעיה שתרצו שנפתור? כתבו לנו." The current homepage does not embed those videos; the five hosted MP4s are on he.html.
+
+### איך זה עובד (https://nsharandroidnstudio.github.io/production-ai-site/#how)
+Heading: מהבעיה לפתרון שעובד לבד
+1. בוחרים בעיה מהחיים — משהו שחוזר כל שבוע, מבלבל, או פשוט לוקח יותר מדי זמן.
+2. מגלים את הפיצ'ר המתאים — פרויקט, משימה מתוזמנת, סקיל או מחברת. בסרטון מראים בדיוק איפה לוחצים.
+3. מגדירים פעם אחת — ומשם זה עובד בשבילכם: כל שבוע, בכל שיחה, באותו סגנון.
+Safety: שלושה כללים לפני שמתחילים. לא שולחים לצ'אט סיסמאות, מספר תעודת זהות או פרטי אשראי. כשנותנים גישה לקבצים, בוחרים רק את התיקייה שצריך. ותמיד בודקים את התוצאה, כי גם AI יכול לטעות.
+
+### מה מסתתר בצ'אט (https://nsharandroidnstudio.github.io/production-ai-site/#tools)
+Heading: שמונה דברים שהצ'אט שלכם כבר יודע לעשות
+רוב האנשים משתמשים רק בשאלה ותשובה. כל אחד מאלה חוסך שעות בשבוע.
+- Projects — פרויקט שזוכר את כל החומרים וההחלטות, בכל שיחה. (ChatGPT · Claude)
+- משימות מתוזמנות — הצ'אט עושה משהו בשבילכם בשעה קבועה, לבד. (ChatGPT · Claude · Grok)
+- Skills — מלמדים פעם אחת, והוא עושה את זה בסגנון שלכם תמיד. (Claude)
+- Artifacts — מחשבונים, טבלאות ומשחקים שנבנים בתוך השיחה. (Claude)
+- Cowork — Claude עובד על הקבצים במחשב שלכם, באישור שלכם. (Claude)
+- Notebooks — לומד רק מהחומרים שלכם, ומכין פודקאסט ובוחן. (Gemini · NotebookLM)
+- Gems ו-GPTs — צ'אט עם הוראות קבועות, לכל תפקיד שצריך. (Gemini · ChatGPT)
+- Claude Code — בונה אתרים ואפליקציות קטנות, מתיאור במילים. (Claude)
+
+### מי אנחנו (https://nsharandroidnstudio.github.io/production-ai-site/#about)
+דניאל וניר. אנחנו עובדים עם AI כל יום, ומסבירים אותו כמו שהיינו מסבירים להורים שלנו: לאט, בפשטות, ועם דוגמה מהחיים.
+- דניאל נחמן, מנהל מוצר AI. השיק יותר מ-20 מוצרי AI. אוהב לקחת דבר מסובך ולהפוך אותו לשלושה צעדים. LinkedIn: https://www.linkedin.com/in/daniel-nahman-990b09152
+- ניר שרון, מהנדס AI. בונה סוכני AI שעובדים בעולם האמיתי. זכה בפרס חדשנות על אפליקציה שמזהה מזגן מתמונה. LinkedIn: https://www.linkedin.com/in/nir-sharon-b76b2b27a
+
+### לארגונים ולקהילות (https://nsharandroidnstudio.github.io/production-ai-site/#orgs)
+מביאים את AI קל אליכם. לצוות, למתנ"ס, לבית הספר או לכנס. בשפה פשוטה, עם תרגול על בעיות אמיתיות.
+- הרצאה של 45 דקות: מה AI יכול לעשות בשבילכם כבר מחר, עם דוגמאות מהחיים.
+- סדנה מעשית של חצי יום: כל משתתף יוצא עם כלים שעובדים לו, בטלפון שלו.
+- לצוותים טכניים: סדנאות עומק על סוכני AI, MCP ו-RAG, למי שבונה מוצרים.
+
+### Contact (https://nsharandroidnstudio.github.io/production-ai-site/#contact)
+בואו נדבר. ספרו לנו על הקבוצה שלכם, או על בעיה שתרצו שנפתור בסרטון.
+daniel.nahman@gmail.com
+nshar1999@gmail.com
+Footer: בגובה העיניים · © 2026 דניאל נחמן וניר שרון · מדיניות פרטיות
+
+---
+
+## Privacy policy — https://nsharandroidnstudio.github.io/production-ai-site/privacy.html
+
+Updated 10 November 2026 (עודכן ב־10 בנובמבר 2026).
+
+Hebrew summary: AI קל הוא ערוץ של דניאל נחמן וניר שרון, עם סרטונים קצרים בעברית על בינה מלאכותית. לשאלות: simpleai339@gmail.com.
+האתר: אין טפסים, אין עוגיות ואין כלי מעקב או סטטיסטיקה. הגופנים נטענים מ־Google Fonts. מיילים משמשים רק כדי לענות.
+kal publish: כלי פנימי שמעלה את הסרטונים של AI קל לערוץ היוטיוב (https://www.youtube.com/@kal.ai.4u, מזהה UCvpu-wEnJoabzxN_hppQcaQ) ולחשבון האינסטגרם של AI קל בלבד. מ־YouTube היא מבקשת הרשאות העלאה וקריאת פרטי הערוץ בחשבון של הערוץ בלבד. אין איסוף מידע על צופים. אסימון ההתחברות נשמר מוצפן ב-AWS. השימוש ב-Google APIs עומד ב-Google API Services User Data Policy, כולל Limited Use.
+
+English (on the same page): AI Kal (AI קל) is a Hebrew channel about AI by Daniel Nahman and Nir Sharon. The website has no forms, cookies, or analytics. kal publish is an internal tool that uploads AI Kal's own videos to AI Kal's own YouTube channel (https://www.youtube.com/@kal.ai.4u, channel ID UCvpu-wEnJoabzxN_hppQcaQ) and Instagram account, and nowhere else.
+
+---
+
+## Production AI page — https://nsharandroidnstudio.github.io/production-ai-site/he.html
+
+This is an earlier Hebrew landing page still published on the same GitHub Pages site. It is branded "Production AI" (not AI קל). It is not an English translation of the homepage (a previous "English" nav link pointed at index.html, which is also Hebrew).
+
+Title: Production AI | ניר שרון ודניאל נחמן
+Description: הרצאות, סרטונים, סדנאות ובניית סוכני AI בהתאמה אישית עם ניר שרון ודניאל נחמן.
+Hero: מביאים AI לעבוד בפרודקשן. הרצאות, סרטונים, סדנאות ובניית סוכני AI, משני אנשי מקצוע שמפעילים אותם בעבודה היומיומית.
+
+### מה אנחנו עושים (https://nsharandroidnstudio.github.io/production-ai-site/he.html#what)
+הנדסת AI מעשית, מוסברת בפשטות ונבנית כמו שצריך.
+- הרצאות: על סוכנים, MCP, RAG ובניית מוצרי AI, לצוותים, למיטאפים ולכיתות.
+- סרטונים: קצרים בעברית שהופכים רעיונות מורכבים בהנדסת AI לברורים בפחות מדקה.
+- סדנאות: מעשיות שבהן הצוות בונה סוכן עובד ויוצא עם הקוד ביד.
+- סוכנים בהתאמה אישית: מתכננים, בונים ומפעילים סוכנים למוצר, עם הערכת איכות ותצפית מהיום הראשון.
+
+### פרויקטים אמיתיים שהשקנו (https://nsharandroidnstudio.github.io/production-ai-site/he.html#projects)
+- My Tadiran: זיהוי מזגנים — YOLO ו-LLM מזהים כל דגם מזגן תוך שניות עבור אלפי משתמשים. זוכה פרס החדשנות של התאחדות השיווק הישראלית 2025. (ראייה ממוחשבת + LLM)
+- IBI Smart OCR — סוכן שמחלץ נתונים ממסמכי בנק בשילוב OCR ו-GenAI. בפרודקשן, עם דיוק של 99% על מדגם של 1,000 מסמכים.
+- סוכנים על הרשת החיה — בונים את הדרך שבה סוכני AI משתמשים באינטרנט ב-Bright Data: כלי שרת MCP, סקילים לעוזרי קוד ואינטגרציות לפריימוורקים כמו LangChain, עם דגש על סוכנים שמסיימים את המשימה באופן אמין.
+
+### נושאים להרצאות ולסדנאות (https://nsharandroidnstudio.github.io/production-ai-site/he.html#topics)
+כל נושא זמין כהרצאה של 45 דקות או כסדנה מעשית של חצי יום.
+- בונים את הסוכן הראשון (סדנה): מקריאת LLM פשוטה ועד סוכן שמשתמש בכלים: פרומפטים, כלים, לולאות ופלט מובנה על AWS Bedrock.
+- MCP בפשטות (הרצאה): מהו Model Context Protocol, איך סכמות כלים מכוונות סוכן, ואיך כותבים תיאורי כלים שעובדים.
+- Agentic RAG (סדנה): מאגרי ידע, סינון לפי מטא-דאטה, איכות שליפה, ומתי סוכן צריך לחפש ולא לנחש.
+- זיכרון לסוכני AI (הרצאה): זיכרון קצר טווח, ארוך טווח ואפיזודי, ומה לטעון להקשר ומתי.
+- סוכני Text-to-SQL (סדנה): נותנים למשתמשים לא טכניים לחקור נתונים בשפה חופשית, עם מנגנוני הגנה ששומרים על שאילתות נכונות ובטוחות.
+- Prompt injection ואבטחת סוכנים (הרצאה): דמואים חיים של איך מרמים סוכנים, וההגנות שעומדות בפרודקשן.
+- הערכת איכות, tracing ותצפית (סדנה): מודדים איכות סוכן לפני ואחרי ההשקה עם eval-driven design ו-tracing בסגנון Langfuse.
+- מ-PoC לפרודקשן (הרצאה): הגדרת פיצ'רי GenAI, הגעה ליותר מ-90% דיוק, והשקה עם צוות רב-תחומי.
+- סוכני קוד ולולאות אוטונומיות (הרצאה): איך סוכנים קוראים, עורכים ומשפרים קוד לבד, ואיך מכניסים אותם לעבודה בצוות.
+
+### הסרטונים שלנו (https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos)
+Self-hosted MP4s on this page; the same channel also publishes on YouTube at https://www.youtube.com/@kal.ai.4u. Durations measured from the files in the repo:
+
+- מה זה MCP? — איך תקן אחד מחבר כלים לכל סוכן AI.
+  https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-explained.mp4 (poster: https://nsharandroidnstudio.github.io/production-ai-site/posters/mcp-explained.jpg, about 55 seconds)
+- איך סוכן בוחר כלי — סכמות כלים, ולמה התיאורים חשובים.
+  https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-tool-schema.mp4 (poster: https://nsharandroidnstudio.github.io/production-ai-site/posters/mcp-tool-schema.jpg, about 49 seconds)
+- סוכנים והכלים שלהם — מה מאפשר ל-LLM לפעול ולא רק לשוחח.
+  https://nsharandroidnstudio.github.io/production-ai-site/videos/agent-tools.mp4 (poster: https://nsharandroidnstudio.github.io/production-ai-site/posters/agent-tools.jpg, about 66 seconds)
+- הלולאה של AutoResearch — סוכן שקורא, עורך ומשפר קוד בעצמו.
+  https://nsharandroidnstudio.github.io/production-ai-site/videos/autoresearch.mp4 (poster: https://nsharandroidnstudio.github.io/production-ai-site/posters/autoresearch.jpg, about 76 seconds)
+- אפשר לרמות AI? — Prompt injection שמוסתר בקורות חיים.
+  https://nsharandroidnstudio.github.io/production-ai-site/videos/prompt-injection.mp4 (poster: https://nsharandroidnstudio.github.io/production-ai-site/posters/prompt-injection.jpg, about 34 seconds)
+
+### מי אנחנו (https://nsharandroidnstudio.github.io/production-ai-site/he.html#team)
+שני בונים: אחד עם חשיבה מוצרית ואחד עם חשיבה הנדסית.
+
+ניר שרון — מהנדס AI ב-Bright Data
+- בינה מלאכותית סוכנית וארכיטקטורת ענן על AWS
+- בעבר ב-COMMIT: בניית סוכנים בפרודקשן ל-OCR, Text-to-SQL ו-Agentic RAG
+- זוכה פרס החדשנות של התאחדות השיווק הישראלית 2025
+- תואר ראשון במדעי המחשב באוניברסיטת רייכמן, סטודנט ל-MBA באוניברסיטת תל אביב
+- LinkedIn: https://www.linkedin.com/in/nir-sharon-b76b2b27a/
+
+דניאל נחמן — מנהל מוצר בכיר ל-AI ב-Wiliot
+- בעבר ב-COMMIT: השקת יותר מ-20 מוצרי GenAI וסוכנים ללקוחות B2B
+- למעלה מ-6 שנים, ממערכות בחיל האוויר ועד AI על AWS
+- תואר שני בהנדסת מערכות, תואר ראשון בהנדסת אווירונאוטיקה
+- LinkedIn: https://www.linkedin.com/in/daniel-nahman-990b09152/
+
+### Contact (https://nsharandroidnstudio.github.io/production-ai-site/he.html#contact)
+בואו נבנה משהו. רוצים הרצאה, סדנה או סוכן למוצר שלכם?
+nshar1999@gmail.com
+daniel.nahman@gmail.com
+Footer: © 2026 Production AI · ניר שרון ודניאל נחמן

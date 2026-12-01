@@ -1,0 +1,60 @@
+# AI קל (AI Kal)
+
+> Short, plain-language Hebrew guides and videos that show how everyday features in ChatGPT, Claude, Gemini, and Grok solve everyday problems. Created by Daniel Nahman (AI product manager) and Nir Sharon (AI engineer).
+
+AI קל ("AI Kal", Hebrew for "AI made easy") is a static, right-to-left Hebrew site. There is no English homepage. YouTube channel: [https://www.youtube.com/@kal.ai.4u](https://www.youtube.com/@kal.ai.4u) (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Contact: simpleai339@gmail.com, or daniel.nahman@gmail.com and nshar1999@gmail.com.
+
+Preferred entry points for agents: this file, [https://nsharandroidnstudio.github.io/production-ai-site/llms-full.txt](https://nsharandroidnstudio.github.io/production-ai-site/llms-full.txt), and the homepage HTML (content is in the document, not rendered only by JavaScript).
+
+## Pages
+
+- [AI קל — homepage](https://nsharandroidnstudio.github.io/production-ai-site/): Nine practical how-tos and an overview of hidden chat features. Sections: problems, how it works, tools, about, organizations, contact.
+- [מדיניות פרטיות / Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html): Privacy policy for the website and the internal kal publish app. Hebrew and English on one page.
+- [Production AI (he.html)](https://nsharandroidnstudio.github.io/production-ai-site/he.html): Earlier Hebrew page (still live) with lecture and workshop topics, production project case studies, and five self-hosted explainer videos.
+
+## Homepage sections
+
+- [מה מציק לכם היום? (everyday problems)](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Nine three-step solutions, filterable by home, money, study, family, and work.
+- [איך זה עובד](https://nsharandroidnstudio.github.io/production-ai-site/#how): Pick a recurring problem, learn the matching feature, set it up once.
+- [מה מסתתר בצ'אט (hidden chat features)](https://nsharandroidnstudio.github.io/production-ai-site/#tools): Projects, scheduled tasks, Skills, Artifacts, Cowork, Notebooks (NotebookLM), Gems and GPTs, Claude Code. Also covered in the how-tos: Grok Automations.
+- [מי אנחנו](https://nsharandroidnstudio.github.io/production-ai-site/#about): Daniel Nahman and Nir Sharon.
+- [לארגונים ולקהילות](https://nsharandroidnstudio.github.io/production-ai-site/#orgs): 45-minute lecture, half-day hands-on workshop, and deeper workshops on AI agents, MCP, and RAG for technical teams.
+- [דברו איתנו](https://nsharandroidnstudio.github.io/production-ai-site/#contact): Email contact for groups or video-topic requests.
+
+## Everyday how-tos (on the homepage)
+
+- [רשימת קניות ותפריט לשבוע](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Scheduled task (ChatGPT / Claude) builds a weekly menu and shopping list.
+- [מבחן מחר וכל החומר מפוזר בצילומים](https://nsharandroidnstudio.github.io/production-ai-site/#problems): NotebookLM studies only the files you upload, then makes an audio overview and a practice quiz.
+- [קבלות, חשבונות ואחריות שמפוזרים בכל המחשב](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Claude Cowork sorts receipts and builds an expenses table.
+- [בר מצווה, שיפוץ או חתונה, ואלף פרטים בראש](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Project remembers quotes, guests, and budget across chats.
+- [מחשבון תקציב משפחתי שבאמת משתמשים בו](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Claude Artifact budget calculator, shared by link.
+- [כותבים את אותו סוג הודעה שוב ושוב](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Claude Skill that writes quotes in your style.
+- [מורה פרטי שלא נותן לילד את התשובה](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Gemini Gem that tutors with questions, not answers.
+- [סיכום בוקר רק על מה שחשוב לכם](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Grok Automation that sends a short morning briefing.
+- [דף נחיתה לעסק או לקייטנה, בלי מתכנת](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Claude Code builds a small site from a description.
+
+## YouTube
+
+- [AI קל on YouTube (@kal.ai.4u)](https://www.youtube.com/@kal.ai.4u): The Hebrew video channel. Channel ID: `UCvpu-wEnJoabzxN_hppQcaQ` ([channel URL](https://www.youtube.com/channel/UCvpu-wEnJoabzxN_hppQcaQ)). An Instagram account is mentioned in the privacy policy, but no Instagram URL is published on the site.
+
+## Videos (self-hosted; also embedded on he.html)
+
+These MP4s are in the repo and on the live site. Short Hebrew videos also go to the YouTube channel above.
+
+- [מה זה MCP?](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — How one standard connects tools to any AI agent. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-explained.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-explained.mp4)
+- [איך סוכן בוחר כלי](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — Tool schemas, and why descriptions matter. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-tool-schema.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/mcp-tool-schema.mp4)
+- [סוכנים והכלים שלהם](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — What lets an LLM act, not only chat. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/agent-tools.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/agent-tools.mp4)
+- [הלולאה של AutoResearch](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — An agent that reads, edits, and improves code on its own. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/autoresearch.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/autoresearch.mp4)
+- [אפשר לרמות AI?](https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos) — Prompt injection hidden in a résumé. File: [https://nsharandroidnstudio.github.io/production-ai-site/videos/prompt-injection.mp4](https://nsharandroidnstudio.github.io/production-ai-site/videos/prompt-injection.mp4)
+
+## People
+
+- [דניאל נחמן (Daniel Nahman)](https://www.linkedin.com/in/daniel-nahman-990b09152): AI product manager. The site says he has launched more than 20 AI products; he.html also lists a senior AI product role at Wiliot and earlier work at COMMIT.
+- [ניר שרון (Nir Sharon)](https://www.linkedin.com/in/nir-sharon-b76b2b27a): AI engineer. The site says he builds production AI agents and won an innovation award for an app that identifies an air conditioner from a photo; he.html also lists an AI engineering role at Bright Data.
+
+## Optional
+
+- [Full site text for LLMs](https://nsharandroidnstudio.github.io/production-ai-site/llms-full.txt)
+- [XML sitemap](https://nsharandroidnstudio.github.io/production-ai-site/sitemap.xml)
+- [Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html)
+- [GitHub repository](https://github.com/nsharandroidnstudio/production-ai-site)

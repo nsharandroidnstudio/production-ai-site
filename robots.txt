@@ -1,0 +1,75 @@
+# AI קל (AI Kal)
+# Published at https://nsharandroidnstudio.github.io/production-ai-site/robots.txt
+#
+# Important for operators: GitHub Pages project sites are crawled as
+# https://nsharandroidnstudio.github.io/.... Crawlers only honor robots.txt at
+# the domain root (https://nsharandroidnstudio.github.io/robots.txt), which is
+# controlled by the user/organization Pages repo, not this project repo.
+# Add a matching Allow + Sitemap there, or this policy may be ignored.
+# This file still helps agents that fetch /production-ai-site/robots.txt directly.
+
+User-agent: *
+Allow: /
+
+# Explicit allow for common search and AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+Sitemap: https://nsharandroidnstudio.github.io/production-ai-site/sitemap.xml
