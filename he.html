@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Production AI | ניר שרון ודניאל נחמן</title>
 <meta name="description" content="הרצאות, סרטונים, סדנאות ובניית סוכני AI בהתאמה אישית עם ניר שרון ודניאל נחמן.">
 <link rel="canonical" href="https://nsharandroidnstudio.github.io/production-ai-site/he.html">
@@ -22,62 +22,37 @@
 <meta name="twitter:title" content="Production AI | ניר שרון ודניאל נחמן">
 <meta name="twitter:description" content="הרצאות, סרטונים, סדנאות ובניית סוכני AI בהתאמה אישית עם ניר שרון ודניאל נחמן.">
 <meta name="twitter:image" content="https://nsharandroidnstudio.github.io/production-ai-site/assets/hosts.webp">
-<style>
-:root{--bg:#0b0d14;--card:#141826;--line:#232a40;--text:#e8ecf7;--mute:#98a2c0;--accent:#7c9cff;--accent2:#5eead4}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
-a{color:var(--accent);text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;background:#0b0d14ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
-nav b{letter-spacing:.3px}
-nav div a{margin-right:20px;color:var(--mute);font-size:14px}
-nav div a:hover{color:var(--text)}
-.hero{padding:96px 0 64px;text-align:center}
-.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.2;margin-bottom:18px}
-.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--mute);max-width:620px;margin:0 auto 28px;font-size:18px}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--accent);color:#0b0d14;font-weight:600}
-.btn.ghost{background:none;border:1px solid var(--line);color:var(--text);margin-right:10px}
-section{padding:56px 0}
-h2{font-size:28px;margin-bottom:8px}
-.sub{color:var(--mute);margin-bottom:28px}
-.grid{display:grid;gap:18px}
-.offers{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{font-size:18px;margin-bottom:6px}
-.card p{color:var(--mute);font-size:15px}
-.icon{font-size:28px;margin-bottom:10px}
-.videos{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
-.vid{padding:0;overflow:hidden}
-.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
-.vid .t{padding:14px 16px}
-.vid h3{font-size:15px}
-.vid p{font-size:13px;color:var(--mute)}
-.people{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-.person{display:flex;gap:18px;align-items:flex-start}
-.person img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:2px solid var(--line);flex:none}
-.person h3{font-size:20px}
-.role{color:var(--accent2);font-size:14px;margin-bottom:8px}
-.person ul{padding-right:18px;color:var(--mute);font-size:14px}
-.topics{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--accent2);margin-bottom:10px}
-.in{display:inline-block;margin-top:10px;font-size:14px}
-footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px;text-align:center}
-</style>
+
+<meta name="theme-color" content="#F8FAFF">
+<link rel="icon" href="img/ai-kal-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Heebo:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<!-- Analytics: add the tracking script tag here, inside the head, on every page. -->
 </head>
-<body>
-<nav><div class="wrap"><b>Production AI</b><div><a href="#what">מה אנחנו עושים</a><a href="#projects">פרויקטים</a><a href="#topics">נושאים</a><a href="#videos">סרטונים</a><a href="#team">הצוות</a><a href="#contact">יצירת קשר</a><a href="https://nsharandroidnstudio.github.io/production-ai-site/">AI קל</a> <a href="https://www.youtube.com/@kal.ai.4u" target="_blank" rel="noopener">יוטיוב</a></div></div></nav>
+<body class="pro">
+<a class="skip-link" href="#what">דילוג לתוכן</a>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="AI קל, לעמוד הבית"><img class="brand-mark" src="img/ai-kal-mark.svg" alt="" width="40" height="40"><span class="brand-word"><span lang="en">AI</span> <span class="kal">קל</span></span></a>
+    <nav class="nav" id="nav" aria-label="ניווט ראשי"><a href="index.html#problems">מה מציק לכם</a><a href="index.html#how">איך זה עובד</a><a href="index.html#tools">מה מסתתר בצ'אט</a><a href="index.html#reels">רילז</a><a href="index.html#about">מי אנחנו</a><a href="index.html#orgs">לארגונים</a><a href="he.html" aria-current="page">הרצאות וסדנאות</a><a href="https://www.youtube.com/@kal.ai.4u" target="_blank" rel="noopener">יוטיוב</a></nav>
+    <a class="btn btn-primary" href="index.html#contact">דברו איתנו</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">תפריט</button>
+  </div>
+</header>
 
-<header class="hero"><div class="wrap">
-<h1>מביאים AI <span>לעבוד בפרודקשן</span></h1>
-<p>הרצאות, סרטונים, סדנאות ובניית סוכני AI, משני אנשי מקצוע שמפעילים אותם בעבודה היומיומית.</p>
-<a class="btn" href="#videos">לצפייה בסרטונים</a><a class="btn ghost" href="#contact">בואו נעבוד ביחד</a>
-</div></header>
+<main>
+<section class="hero pro-hero"><div class="wrap">
+<span class="eyebrow">הרצאות · סדנאות · סוכני AI</span>
+<h1>מביאים AI <span class="mark">לעבוד בפרודקשן</span></h1>
+<p class="lead">הרצאות, סרטונים, סדנאות ובניית סוכני AI, משני אנשי מקצוע שמפעילים אותם בעבודה היומיומית.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#videos">לצפייה בסרטונים</a><a class="btn" href="#contact">בואו נעבוד ביחד</a></div>
+<nav class="page-tabs" aria-label="בעמוד הזה"><a href="#what">מה אנחנו עושים</a><a href="#projects">פרויקטים</a><a href="#topics">נושאים</a><a href="#videos">סרטונים</a><a href="#team">הצוות</a><a href="#contact">יצירת קשר</a></nav>
+</div></section>
 
-<section id="what"><div class="wrap">
-<h2>מה אנחנו עושים</h2><p class="sub">הנדסת AI מעשית, מוסברת בפשטות ונבנית כמו שצריך.</p>
+<section class="section" id="what"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">מה אנחנו עושים</span><h2 class="h2">מה אנחנו עושים</h2><p>הנדסת AI מעשית, מוסברת בפשטות ונבנית כמו שצריך.</p></div>
 <div class="grid offers">
 <div class="card"><div class="icon">🎤</div><h3>הרצאות</h3><p>הרצאות על סוכנים, MCP, RAG ובניית מוצרי AI, לצוותים, למיטאפים ולכיתות.</p></div>
 <div class="card"><div class="icon">🎬</div><h3>סרטונים</h3><p>סרטונים קצרים בעברית שהופכים רעיונות מורכבים בהנדסת AI לברורים בפחות מדקה.</p></div>
@@ -85,15 +60,15 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-si
 <div class="card"><div class="icon">🤖</div><h3>סוכנים בהתאמה אישית</h3><p>מתכננים, בונים ומפעילים סוכנים למוצר שלכם, עם הערכת איכות ותצפית מהיום הראשון.</p></div>
 </div></div></section>
 
-<section id="projects"><div class="wrap">
-<h2>פרויקטים אמיתיים שהשקנו</h2><p class="sub">מה שאנחנו מלמדים מגיע ממערכות שרצות בפרודקשן.</p>
+<section class="section" id="projects"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">פרויקטים</span><h2 class="h2">פרויקטים אמיתיים שהשקנו</h2><p>מה שאנחנו מלמדים מגיע ממערכות שרצות בפרודקשן.</p></div>
 <div class="grid topics">
 <div class="card"><span class="tag">ראייה ממוחשבת + LLM</span><h3>My Tadiran: זיהוי מזגנים</h3><p>YOLO ו-LLM מזהים כל דגם מזגן תוך שניות עבור אלפי משתמשים. זוכה פרס החדשנות של התאחדות השיווק הישראלית 2025.</p></div>
 <div class="card"><span class="tag">OCR + GenAI</span><h3>IBI Smart OCR</h3><p>סוכן שמחלץ נתונים ממסמכי בנק בשילוב OCR ו-GenAI. בפרודקשן, עם דיוק של 99% על מדגם של 1,000 מסמכים.</p></div>
 <div class="card"><span class="tag">Bright Data</span><h3>סוכנים על הרשת החיה</h3><p>בונים את הדרך שבה סוכני AI משתמשים באינטרנט ב-Bright Data: כלי שרת MCP, סקילים לעוזרי קוד ואינטגרציות לפריימוורקים כמו LangChain, עם דגש על סוכנים שמסיימים את המשימה באופן אמין.</p></div>
 </div></div></section>
-<section id="topics"><div class="wrap">
-<h2>נושאים להרצאות ולסדנאות</h2><p class="sub">כל נושא זמין כהרצאה של 45 דקות או כסדנה מעשית של חצי יום.</p>
+<section class="section" id="topics"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">נושאים</span><h2 class="h2">נושאים להרצאות ולסדנאות</h2><p>כל נושא זמין כהרצאה של 45 דקות או כסדנה מעשית של חצי יום.</p></div>
 <div class="grid topics">
 <div class="card"><span class="tag">סדנה</span><h3>בונים את הסוכן הראשון</h3><p>מקריאת LLM פשוטה ועד סוכן שמשתמש בכלים: פרומפטים, כלים, לולאות ופלט מובנה על AWS Bedrock.</p></div>
 <div class="card"><span class="tag">הרצאה</span><h3>MCP בפשטות</h3><p>מהו Model Context Protocol, איך סכמות כלים מכוונות סוכן, ואיך כותבים תיאורי כלים שעובדים.</p></div>
@@ -106,8 +81,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-si
 <div class="card"><span class="tag">הרצאה</span><h3>סוכני קוד ולולאות אוטונומיות</h3><p>איך סוכנים קוראים, עורכים ומשפרים קוד לבד, ואיך מכניסים אותם לעבודה בצוות שלכם.</p></div>
 </div></div></section>
 
-<section id="videos"><div class="wrap">
-<h2>הסרטונים שלנו</h2><p class="sub">הסברים קצרים בעברית. לחצו להפעלה.</p>
+<section class="section" id="videos"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">סרטונים</span><h2 class="h2">הסרטונים שלנו</h2><p>הסברים קצרים בעברית. לחצו להפעלה.</p></div>
 <div class="grid videos">
 <div class="card vid"><video controls preload="none" playsinline poster="posters/mcp-explained.jpg" src="videos/mcp-explained.mp4"></video><div class="t"><h3>מה זה MCP?</h3><p>איך תקן אחד מחבר כלים לכל סוכן AI.</p></div></div>
 <div class="card vid"><video controls preload="none" playsinline poster="posters/mcp-tool-schema.jpg" src="videos/mcp-tool-schema.mp4"></video><div class="t"><h3>איך סוכן בוחר כלי</h3><p>סכמות כלים, ולמה התיאורים חשובים.</p></div></div>
@@ -116,8 +91,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-si
 <div class="card vid"><video controls preload="none" playsinline poster="posters/prompt-injection.jpg" src="videos/prompt-injection.mp4"></video><div class="t"><h3>אפשר לרמות AI?</h3><p>Prompt injection שמוסתר בקורות חיים.</p></div></div>
 </div></div></section>
 
-<section id="team"><div class="wrap">
-<h2>מי אנחנו</h2><p class="sub">שני בונים: אחד עם חשיבה מוצרית ואחד עם חשיבה הנדסית.</p>
+<section class="section" id="team"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">הצוות</span><h2 class="h2">מי אנחנו</h2><p>שני בונים: אחד עם חשיבה מוצרית ואחד עם חשיבה הנדסית.</p></div>
 <div class="grid people">
 <div class="card person"><img src="img/nir.png" alt="ניר שרון"><div><h3>ניר שרון</h3><div class="role">מהנדס AI ב-Bright Data</div>
 <ul><li>בינה מלאכותית סוכנית וארכיטקטורת ענן על AWS</li><li>בעבר ב-COMMIT: בניית סוכנים בפרודקשן ל-OCR, Text-to-SQL ו-Agentic RAG</li><li>זוכה פרס החדשנות של התאחדות השיווק הישראלית 2025</li><li>תואר ראשון במדעי המחשב באוניברסיטת רייכמן, סטודנט ל-MBA באוניברסיטת תל אביב</li></ul>
@@ -127,13 +102,47 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-si
 <a class="in" href="https://www.linkedin.com/in/daniel-nahman-990b09152/" target="_blank" rel="noopener">LinkedIn ←</a></div></div>
 </div></div></section>
 
-<section id="contact"><div class="wrap" style="text-align:center">
-<h2>בואו נבנה משהו</h2><p class="sub">רוצים הרצאה, סדנה או סוכן למוצר שלכם?</p>
-<a class="btn" href="mailto:nshar1999@gmail.com">nshar1999@gmail.com</a>
-<a class="btn ghost" href="mailto:daniel.nahman@gmail.com">daniel.nahman@gmail.com</a>
+<section class="band lilac" id="contact"><div class="wrap pro-contact" style="display:flex;flex-direction:column;gap:var(--space-6)">
+<div class="sec-head"><span class="eyebrow">יצירת קשר</span><h2 class="h2">בואו נבנה משהו</h2><p>רוצים הרצאה, סדנה או סוכן למוצר שלכם?</p></div>
+<div class="btns"><a class="btn btn-primary" href="mailto:nshar1999@gmail.com">nshar1999@gmail.com</a><a class="btn" href="mailto:daniel.nahman@gmail.com">daniel.nahman@gmail.com</a></div>
 </div></section>
+</main>
 
-<footer>© 2026 Production AI · ניר שרון ודניאל נחמן · <a href="https://www.youtube.com/@kal.ai.4u" target="_blank" rel="noopener">יוטיוב</a></footer>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-about">
+      <a class="brand" href="index.html" aria-label="AI קל, לעמוד הבית"><img class="brand-mark" src="img/ai-kal-mark.svg" alt="" width="40" height="40"><span class="brand-word"><span lang="en">AI</span> <span class="kal">קל</span></span></a>
+      <p>טיפים מעשיים לבינה מלאכותית, בעברית פשוטה. בגובה העיניים.</p>
+      <div class="foot-social">
+        <a href="https://www.youtube.com/@kal.ai.4u" target="_blank" rel="noopener" aria-label="AI קל ביוטיוב"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/></svg></a>
+        <a href="https://www.instagram.com/kal.ai.4u/" target="_blank" rel="noopener" aria-label="AI קל באינסטגרם"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M16.5 7.5v.01"/></svg></a>
+      </div>
+    </div>
+    <nav class="foot-col" aria-label="באתר">
+      <h2>באתר</h2>
+      <ul>
+        <li><a href="index.html#problems">מה מציק לכם</a></li>
+        <li><a href="index.html#how">איך זה עובד</a></li>
+        <li><a href="index.html#tools">מה מסתתר בצ'אט</a></li>
+        <li><a href="index.html#reels">רילז</a></li>
+        <li><a href="index.html#about">מי אנחנו</a></li>
+        <li><a href="index.html#orgs">לארגונים ולקהילות</a></li>
+        <li><a href="he.html">הרצאות וסדנאות</a></li>
+      </ul>
+    </nav>
+    <div class="foot-col">
+      <h2>יצירת קשר</h2>
+      <ul>
+        <li><a href="mailto:daniel.nahman@gmail.com,nshar1999@gmail.com?subject=AI%20%D7%A7%D7%9C">שליחת מייל</a></li>
+        <li><a href="https://www.youtube.com/@kal.ai.4u" target="_blank" rel="noopener">יוטיוב @kal.ai.4u</a></li>
+        <li><a href="https://www.instagram.com/kal.ai.4u/" target="_blank" rel="noopener">אינסטגרם kal.ai.4u</a></li>
+        <li><a href="privacy.html">מדיניות פרטיות</a></li>
+      </ul>
+    </div>
+    <div class="foot-bottom"><span>© 2026 דניאל נחמן וניר שרון · AI קל</span><span>בגובה העיניים</span></div>
+  </div>
+</footer>
+<script src="app.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
