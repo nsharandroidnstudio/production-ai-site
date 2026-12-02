@@ -8,7 +8,7 @@ This is a static HTML site on GitHub Pages. There is no build step and no custom
 
 ## Pages
 
-- [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — an overview of hidden chat features (Projects, Tasks, Skills, Artifacts, Cowork, Notebooks, Gems/GPTs, Claude Code), the top Reels, the founders, and a contact section for organizations.
+- [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — the top Reels, the founders, and a contact section for organizations.
 - [Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html) (`privacy.html`) — Hebrew and English on one page, including the internal kal publish app.
 - [Production AI](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — an earlier Hebrew page that is still live, with lecture/workshop topics and five self-hosted explainer videos.
 

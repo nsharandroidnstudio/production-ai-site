@@ -11,7 +11,7 @@ Contact (channel): simpleai339@gmail.com
 Contact (people): daniel.nahman@gmail.com, nshar1999@gmail.com
 Creators: Daniel Nahman (דניאל נחמן), AI product manager; Nir Sharon (ניר שרון), AI engineer.
 
-The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only filters cards, toggles the mobile menu, copies email addresses, and adds small animations. All how-to text is in the HTML.
+The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only toggles the mobile menu and copies email addresses. The content itself is in the HTML.
 
 There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Instagram is https://www.instagram.com/kal.ai.4u/. TikTok is https://www.tiktok.com/@production__ai.
 
@@ -26,18 +26,6 @@ Description: סרטונים קצרים בעברית שמראים איך הפיצ
 AI קל · סרטונים קצרים בעברית
 בינה מלאכותית לבעיות של כל יום
 אתם כבר מדברים עם הצ'אט. אנחנו מראים מה עוד מסתתר בו: משימות שרצות לבד, פרויקטים שזוכרים הכל, וכלים שנבנים בשבילכם. בלי מילים מסובכות.
-
-### מה מסתתר בצ'אט (https://nsharandroidnstudio.github.io/production-ai-site/#tools)
-Heading: שמונה דברים שהצ'אט שלכם כבר יודע לעשות
-רוב האנשים משתמשים רק בשאלה ותשובה. כל אחד מאלה חוסך שעות בשבוע.
-- Projects — פרויקט שזוכר את כל החומרים וההחלטות, בכל שיחה. (ChatGPT · Claude)
-- משימות מתוזמנות — הצ'אט עושה משהו בשבילכם בשעה קבועה, לבד. (ChatGPT · Claude · Grok)
-- Skills — מלמדים פעם אחת, והוא עושה את זה בסגנון שלכם תמיד. (Claude)
-- Artifacts — מחשבונים, טבלאות ומשחקים שנבנים בתוך השיחה. (Claude)
-- Cowork — Claude עובד על הקבצים במחשב שלכם, באישור שלכם. (Claude)
-- Notebooks — לומד רק מהחומרים שלכם, ומכין פודקאסט ובוחן. (Gemini · NotebookLM)
-- Gems ו-GPTs — צ'אט עם הוראות קבועות, לכל תפקיד שצריך. (Gemini · ChatGPT)
-- Claude Code — בונה אתרים ואפליקציות קטנות, מתיאור במילים. (Claude)
 
 ### חמשת הרילז הכי נצפים (https://nsharandroidnstudio.github.io/production-ai-site/#reels)
 הרילז שהכי הרבה אנשים ראו ב-@kal.ai.4u באינסטגרם (https://www.instagram.com/kal.ai.4u/). מספרים נכון ל-1 בדצמבר 2026; צפיות לפי נתוני אינסטגרם.

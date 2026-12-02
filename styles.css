@@ -90,13 +90,6 @@ main > section:nth-child(even) { --surface: var(--bg-alt); --tile: var(--card-al
 
 .card { background: var(--tile); border-radius: var(--radius); padding: 28px; }
 
-/* chat features */
-.feats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.feat { background: var(--tile); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 8px; }
-.feat-ico { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--accent-soft); color: var(--accent-link); font-size: 22px; margin-bottom: 6px; }
-.feat b { font-size: 18px; font-weight: 600; }
-.feat p { color: var(--text-2); font-size: 15px; line-height: 1.5; }
-.where { margin-top: auto; padding-top: 8px; color: var(--text-2); font-size: 13px; }
 
 /* reels */
 .reels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
@@ -188,7 +181,7 @@ main > .policy { padding-block: 72px 96px; }
 /* responsive */
 @media (max-width: 960px) {
   .topics, .grid.topics { grid-template-columns: repeat(2, 1fr); }
-  .feats, .grid.offers { grid-template-columns: repeat(2, 1fr); }
+  .grid.offers { grid-template-columns: repeat(2, 1fr); }
   .grid.videos { grid-template-columns: repeat(3, 1fr); }
   .reels { grid-template-columns: repeat(3, 1fr); }
   .orgs { grid-template-columns: 1fr; gap: 40px; }
@@ -211,7 +204,6 @@ main > .policy { padding-block: 72px 96px; }
   .hero, main > .hero { padding-block: 40px 64px; }
   .sec-head { margin-bottom: 36px; }
   .topics, .grid.topics, .people, .grid.people, .grid.offers { grid-template-columns: 1fr; }
-  .feats { grid-template-columns: 1fr; }
   .grid.videos { grid-template-columns: repeat(2, 1fr); }
   .reels { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -22px; padding: 0 22px 8px; }
   .reel { flex: 0 0 62%; scroll-snap-align: center; }
