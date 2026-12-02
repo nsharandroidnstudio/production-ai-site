@@ -10,7 +10,7 @@ This is a static HTML site on GitHub Pages. There is no build step and no custom
 
 - [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — nine everyday how-tos and an overview of hidden chat features (Projects, Tasks, Skills, Artifacts, Cowork, Notebooks, Gems/GPTs, Claude Code).
 - [Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html) (`privacy.html`) — Hebrew and English on one page, including the internal kal publish app.
-- [Production AI](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — an earlier Hebrew page that is still live, with lecture/workshop topics, case studies, and five self-hosted explainer videos.
+- [Production AI](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — an earlier Hebrew page that is still live, with lecture/workshop topics and five self-hosted explainer videos.
 
 ## For crawlers and coding agents
 
@@ -31,15 +31,15 @@ python3 -m http.server 8080
 
 ## Brand
 
-AI קל (AI Kal) uses one palette and type system across `index.html`, `he.html` and `privacy.html`, all driven by the tokens at the top of `styles.css`:
+AI קל (AI Kal) uses an Apple-inspired design system across `index.html`, `he.html` and `privacy.html`, driven by the tokens at the top of `styles.css`. Light is the default; dark follows `prefers-color-scheme`.
 
-| Token | Hex | Use |
-|---|---|---|
-| ink | `#1A1D3A` | text, footer |
-| primary (indigo) | `#3A5FD0` | buttons, links, tagline |
-| lilac | `#B9A6FF` | brand accent, chips, mark |
-| sky | `#7CB8FF` | secondary accent |
-| mint | `#A8EBD2` | highlight underline |
-| surface | `#F8FAFF` | page background |
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| background | `#ffffff` | `#000000` | page and alternate sections |
+| surface | `#f5f5f7` | `#161617` | alternate sections, cards |
+| text | `#1d1d1f` | `#f5f5f7` | body and headings |
+| secondary text | `#6e6e73` | `#a1a1a6` | captions, descriptions |
+| accent | `#0071e3` | `#0071e3` | buttons (white text) |
+| link | `#0066cc` | `#2997ff` | links and highlighted words |
 
-Fonts: Rubik (headings, wordmark) and Heebo (body) from Google Fonts. The logo mark is `img/ai-kal-mark.svg` (also the favicon). Visitor counts use Umami Cloud (cookieless); the script tag is in each page's `<head>`.
+Every text and background pair meets WCAG AA (4.5:1) in both modes. Fonts: the system stack (`-apple-system`, SF Pro, Segoe UI) with Heebo from Google Fonts as the Hebrew fallback. The logo is `img/ai-kal-logo-512.png` (the header mark is `img/ai-kal-mark.svg`, also the favicon). Visitor counts use Umami Cloud (cookieless); the script tag is in each page's `<head>`.
