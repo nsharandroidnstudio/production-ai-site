@@ -8,31 +8,17 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 
 ## Pages
 
-- [AI קל — homepage](https://nsharandroidnstudio.github.io/production-ai-site/): Nine practical how-tos and an overview of hidden chat features. Sections: problems, how it works, tools, about, organizations, contact.
+- [AI קל — homepage](https://nsharandroidnstudio.github.io/production-ai-site/): An overview of hidden chat features, the top Instagram Reels, the founders, and lectures for organizations. Sections: tools, reels, about, organizations, contact.
 - [מדיניות פרטיות / Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html): Privacy policy for the website and the internal kal publish app. Hebrew and English on one page.
 - [Production AI (he.html)](https://nsharandroidnstudio.github.io/production-ai-site/he.html): Earlier Hebrew page (still live) with lecture and workshop topics and five self-hosted explainer videos.
 
 ## Homepage sections
 
-- [מה מציק לכם היום? (everyday problems)](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Nine three-step solutions, filterable by home, money, study, family, and work.
-- [איך זה עובד](https://nsharandroidnstudio.github.io/production-ai-site/#how): Pick a recurring problem, learn the matching feature, set it up once.
-- [מה מסתתר בצ'אט (hidden chat features)](https://nsharandroidnstudio.github.io/production-ai-site/#tools): Projects, scheduled tasks, Skills, Artifacts, Cowork, Notebooks (NotebookLM), Gems and GPTs, Claude Code. Also covered in the how-tos: Grok Automations.
+- [מה מסתתר בצ'אט (hidden chat features)](https://nsharandroidnstudio.github.io/production-ai-site/#tools): Projects, scheduled tasks, Skills, Artifacts, Cowork, Notebooks (NotebookLM), Gems and GPTs, Claude Code.
 - [חמשת הרילז הכי נצפים (top Instagram Reels)](https://nsharandroidnstudio.github.io/production-ai-site/#reels): The five most-viewed Reels from @kal.ai.4u with view counts (as of 2026-12-01), each linking to Instagram.
 - [מי אנחנו](https://nsharandroidnstudio.github.io/production-ai-site/#about): Daniel Nahman and Nir Sharon.
 - [לארגונים ולקהילות](https://nsharandroidnstudio.github.io/production-ai-site/#orgs): 45-minute lecture, half-day hands-on workshop, and deeper workshops on AI agents, MCP, and RAG for technical teams.
 - [דברו איתנו](https://nsharandroidnstudio.github.io/production-ai-site/#contact): Email contact for groups or video-topic requests.
-
-## Everyday how-tos (on the homepage)
-
-- [רשימת קניות ותפריט לשבוע](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Scheduled task (ChatGPT / Claude) builds a weekly menu and shopping list.
-- [מבחן מחר וכל החומר מפוזר בצילומים](https://nsharandroidnstudio.github.io/production-ai-site/#problems): NotebookLM studies only the files you upload, then makes an audio overview and a practice quiz.
-- [קבלות, חשבונות ואחריות שמפוזרים בכל המחשב](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Claude Cowork sorts receipts and builds an expenses table.
-- [בר מצווה, שיפוץ או חתונה, ואלף פרטים בראש](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Project remembers quotes, guests, and budget across chats.
-- [מחשבון תקציב משפחתי שבאמת משתמשים בו](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Claude Artifact budget calculator, shared by link.
-- [כותבים את אותו סוג הודעה שוב ושוב](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Claude Skill that writes quotes in your style.
-- [מורה פרטי שלא נותן לילד את התשובה](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Gemini Gem that tutors with questions, not answers.
-- [סיכום בוקר רק על מה שחשוב לכם](https://nsharandroidnstudio.github.io/production-ai-site/#problems): A Grok Automation that sends a short morning briefing.
-- [דף נחיתה לעסק או לקייטנה, בלי מתכנת](https://nsharandroidnstudio.github.io/production-ai-site/#problems): Claude Code builds a small site from a description.
 
 ## YouTube
 

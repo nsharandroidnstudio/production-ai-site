@@ -87,38 +87,8 @@ main > section:nth-child(even) { --surface: var(--bg-alt); --tile: var(--card-al
 .pro-hero .wrap { display: block; max-width: 860px; text-align: center; }
 .pro-hero .lead, .pro-hero .hero-actions { margin-inline: auto; justify-content: center; }
 
-/* problem cards */
-.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 32px; }
-.chip { display: inline-flex; align-items: center; gap: 7px; padding: 8px 18px; border: 1px solid var(--line-strong); border-radius: var(--pill); background: transparent; color: var(--text); font: 500 15px var(--font); cursor: pointer; }
-.chip:hover { background: var(--tile); }
-.chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
-.card { background: var(--tile); border-radius: var(--radius); padding: 28px; }
-details.card { padding: 0; }
-details.card summary { display: grid; gap: 12px; padding: 28px; cursor: pointer; list-style: none; }
-details.card summary::-webkit-details-marker { display: none; }
-details.card h3 { font-size: 20px; font-weight: 600; line-height: 1.3; }
-.meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 14px; color: var(--text-2); }
-.cat { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-2); }
-.tool { font-size: 13px; }
-.more { display: inline-flex; align-items: center; gap: 6px; color: var(--accent-link); font-size: 15px; font-weight: 500; }
-.more .ico { transition: transform .2s; }
-details[open] .more .ico { transform: rotate(180deg); }
-.how-to { padding: 0 28px 28px; }
-.what { padding-top: 20px; border-top: 1px solid var(--line); color: var(--text-2); font-size: 16px; }
-.steps { margin: 16px 0 0; padding-inline-start: 22px; display: grid; gap: 10px; font-size: 16px; }
-.steps li::marker { color: var(--accent-link); font-weight: 700; }
-.steps q { quotes: "„" "“"; font-weight: 500; }
-.empty-note { margin-top: 36px; text-align: center; color: var(--text-2); }
 
-/* how it works */
-.how { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.how li { background: var(--tile); border-radius: var(--radius); padding: 28px; }
-.num { display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: 18px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: 17px; }
-.how p { margin-top: 8px; color: var(--text-2); font-size: 16px; }
-.safe { display: flex; gap: 14px; align-items: flex-start; margin-top: 24px; padding: 22px 28px; background: var(--tile); border-radius: var(--radius); font-size: 16px; }
-.safe .ico { width: 24px; height: 24px; margin-top: 2px; color: var(--accent-link); }
-.safe b { color: var(--text); }
+.card { background: var(--tile); border-radius: var(--radius); padding: 28px; }
 
 /* chat features */
 .feats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
@@ -217,7 +187,7 @@ main > .policy { padding-block: 72px 96px; }
 
 /* responsive */
 @media (max-width: 960px) {
-  .cards, .topics, .grid.topics { grid-template-columns: repeat(2, 1fr); }
+  .topics, .grid.topics { grid-template-columns: repeat(2, 1fr); }
   .feats, .grid.offers { grid-template-columns: repeat(2, 1fr); }
   .grid.videos { grid-template-columns: repeat(3, 1fr); }
   .reels { grid-template-columns: repeat(3, 1fr); }
@@ -240,7 +210,7 @@ main > .policy { padding-block: 72px 96px; }
   main > section { padding-block: 64px; }
   .hero, main > .hero { padding-block: 40px 64px; }
   .sec-head { margin-bottom: 36px; }
-  .cards, .topics, .grid.topics, .how, .people, .grid.people, .grid.offers { grid-template-columns: 1fr; }
+  .topics, .grid.topics, .people, .grid.people, .grid.offers { grid-template-columns: 1fr; }
   .feats { grid-template-columns: 1fr; }
   .grid.videos { grid-template-columns: repeat(2, 1fr); }
   .reels { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -22px; padding: 0 22px 8px; }

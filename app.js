@@ -1,16 +1,5 @@
-// AI קל site: problem filter, mobile menu, copy buttons.
+// AI קל site: mobile menu and copy buttons.
 (function () {
-  const chips = document.querySelectorAll('.chip');
-  const cards = [...document.querySelectorAll('.card')];
-  const count = document.getElementById('count');
-  chips.forEach((chip) => chip.addEventListener('click', () => {
-    chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-    const cat = chip.dataset.cat;
-    let n = 0;
-    cards.forEach((card) => { const show = cat === 'all' || card.dataset.cat === cat; card.hidden = !show; if (show) n++; });
-    if (count) count.textContent = n === 1 ? 'פתרון אחד' : n + ' פתרונות';
-  }));
-
   const menu = document.querySelector('.menu-btn');
   const nav = document.querySelector('.nav');
   if (menu && nav) {
