@@ -42,4 +42,4 @@ AI קל (AI Kal) uses one palette and type system across `index.html`, `he.html`
 | mint | `#A8EBD2` | highlight underline |
 | surface | `#F8FAFF` | page background |
 
-Fonts: Rubik (headings, wordmark) and Heebo (body) from Google Fonts. The logo mark is `img/ai-kal-mark.svg` (also the favicon). To add analytics, put the tracking script tag where the comment in each page's `<head>` says so.
+Fonts: Rubik (headings, wordmark) and Heebo (body) from Google Fonts. The logo mark is `img/ai-kal-mark.svg` (also the favicon). Visitor counts use Umami Cloud (cookieless); the script tag is in each page's `<head>`.

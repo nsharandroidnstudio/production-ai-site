@@ -129,10 +129,10 @@ Footer: בגובה העיניים · © 2026 דניאל נחמן וניר שרו
 Updated 10 November 2026 (עודכן ב־10 בנובמבר 2026).
 
 Hebrew summary: AI קל הוא ערוץ של דניאל נחמן וניר שרון, עם סרטונים קצרים בעברית על בינה מלאכותית. לשאלות: simpleai339@gmail.com.
-האתר: אין טפסים, אין עוגיות ואין כלי מעקב או סטטיסטיקה. הגופנים נטענים מ־Google Fonts. מיילים משמשים רק כדי לענות.
+האתר: אין טפסים ואין עוגיות. האתר משתמש ב־Umami, כלי סטטיסטיקה ידידותי לפרטיות, בלי עוגיות ובלי איסוף מידע אישי. הגופנים נטענים מ־Google Fonts. מיילים משמשים רק כדי לענות.
 kal publish: כלי פנימי שמעלה את הסרטונים של AI קל לערוץ היוטיוב (https://www.youtube.com/@kal.ai.4u, מזהה UCvpu-wEnJoabzxN_hppQcaQ) ולחשבון האינסטגרם של AI קל בלבד. מ־YouTube היא מבקשת הרשאות העלאה וקריאת פרטי הערוץ בחשבון של הערוץ בלבד. אין איסוף מידע על צופים. אסימון ההתחברות נשמר מוצפן ב-AWS. השימוש ב-Google APIs עומד ב-Google API Services User Data Policy, כולל Limited Use.
 
-English (on the same page): AI Kal (AI קל) is a Hebrew channel about AI by Daniel Nahman and Nir Sharon. The website has no forms, cookies, or analytics. kal publish is an internal tool that uploads AI Kal's own videos to AI Kal's own YouTube channel (https://www.youtube.com/@kal.ai.4u, channel ID UCvpu-wEnJoabzxN_hppQcaQ) and Instagram account, and nowhere else.
+English (on the same page): AI Kal (AI קל) is a Hebrew channel about AI by Daniel Nahman and Nir Sharon. The website has no forms and no cookies. It uses Umami, a cookieless privacy-friendly analytics tool that collects no personal data. kal publish is an internal tool that uploads AI Kal's own videos to AI Kal's own YouTube channel (https://www.youtube.com/@kal.ai.4u, channel ID UCvpu-wEnJoabzxN_hppQcaQ) and Instagram account, and nowhere else.
 
 ---
 
