@@ -5,13 +5,15 @@ Source of truth: the live static pages at https://nsharandroidnstudio.github.io/
 Site: https://nsharandroidnstudio.github.io/production-ai-site/
 Repository: https://github.com/nsharandroidnstudio/production-ai-site
 YouTube: https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ)
+Instagram: https://www.instagram.com/kal.ai.4u/
+TikTok: https://www.tiktok.com/@production__ai
 Contact (channel): simpleai339@gmail.com
 Contact (people): daniel.nahman@gmail.com, nshar1999@gmail.com
 Creators: Daniel Nahman (דניאל נחמן), AI product manager; Nir Sharon (ניר שרון), AI engineer.
 
 The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only filters cards, toggles the mobile menu, copies email addresses, and adds small animations. All how-to text is in the HTML.
 
-There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). An Instagram account is mentioned in the privacy policy as a destination for the internal "kal publish" app, but no Instagram URL is published on the site.
+There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Instagram is https://www.instagram.com/kal.ai.4u/. TikTok is https://www.tiktok.com/@production__ai.
 
 ---
 
