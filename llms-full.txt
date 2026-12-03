@@ -7,13 +7,14 @@ Repository: https://github.com/nsharandroidnstudio/production-ai-site
 YouTube: https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ)
 Instagram: https://www.instagram.com/kal.ai.4u/
 TikTok: https://www.tiktok.com/@production__ai
+Facebook: https://www.facebook.com/profile.php?id=61597060264852
 Contact (channel): simpleai339@gmail.com
 Contact (people): daniel.nahman@gmail.com, nshar1999@gmail.com
 Creators: Daniel Nahman (דניאל נחמן), AI product manager; Nir Sharon (ניר שרון), AI engineer.
 
 The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only toggles the mobile menu and copies email addresses. The content itself is in the HTML.
 
-There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Instagram is https://www.instagram.com/kal.ai.4u/. TikTok is https://www.tiktok.com/@production__ai.
+There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Instagram is https://www.instagram.com/kal.ai.4u/. TikTok is https://www.tiktok.com/@production__ai. Facebook is https://www.facebook.com/profile.php?id=61597060264852.
 
 ---
 
@@ -50,7 +51,7 @@ AI קל · סרטונים קצרים בעברית
 בואו נדבר. ספרו לנו על הקבוצה שלכם, או על בעיה שתרצו שנפתור בסרטון.
 daniel.nahman@gmail.com
 nshar1999@gmail.com
-Footer: © 2026 דניאל נחמן וניר שרון · קישורים ליוטיוב, אינסטגרם וטיקטוק, הרצאות וסדנאות, שליחת מייל ומדיניות פרטיות
+Footer: © 2026 דניאל נחמן וניר שרון · קישורים ליוטיוב, אינסטגרם, טיקטוק ופייסבוק, הרצאות וסדנאות, שליחת מייל ומדיניות פרטיות
 
 ---
 

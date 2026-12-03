@@ -24,6 +24,7 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 - [AI קל on YouTube (@kal.ai.4u)](https://www.youtube.com/@kal.ai.4u): The Hebrew video channel. Channel ID: `UCvpu-wEnJoabzxN_hppQcaQ` ([channel URL](https://www.youtube.com/channel/UCvpu-wEnJoabzxN_hppQcaQ)).
 - [AI קל on Instagram (@kal.ai.4u)](https://www.instagram.com/kal.ai.4u/): Short Hebrew Reels, same topics as the YouTube channel.
 - [AI קל on TikTok (@production__ai)](https://www.tiktok.com/@production__ai)
+- [AI קל on Facebook](https://www.facebook.com/profile.php?id=61597060264852): The new Facebook Page (AI קל).
 
 ## Videos (self-hosted; also embedded on he.html)
 
