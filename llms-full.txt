@@ -27,6 +27,7 @@ Description: סרטונים קצרים בעברית שמראים איך הפיצ
 AI קל · סרטונים קצרים בעברית
 בינה מלאכותית לבעיות של כל יום
 אתם כבר מדברים עם הצ'אט. אנחנו מראים מה עוד מסתתר בו: משימות שרצות לבד, פרויקטים שזוכרים הכל, וכלים שנבנים בשבילכם. בלי מילים מסובכות.
+Primary follow buttons: Facebook (https://www.facebook.com/profile.php?id=61597060264852), YouTube (https://www.youtube.com/@kal.ai.4u), Instagram (https://www.instagram.com/kal.ai.4u/). The hero art is a phone frame of the leading Instagram Reel, "דאשבורד הוצאות שמתעדכן לבד מהבנק ומהאשראי", linking to https://www.instagram.com/reel/DgFxm0jmStk/.
 
 ### חמשת הרילז הכי נצפים (https://nsharandroidnstudio.github.io/production-ai-site/#reels)
 הרילז שהכי הרבה אנשים ראו ב-@kal.ai.4u באינסטגרם (https://www.instagram.com/kal.ai.4u/). מספרים נכון ל-1 בדצמבר 2026; צפיות לפי נתוני אינסטגרם.
