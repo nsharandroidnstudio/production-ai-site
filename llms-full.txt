@@ -7,13 +7,14 @@ Repository: https://github.com/nsharandroidnstudio/production-ai-site
 YouTube: https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ)
 Instagram: https://www.instagram.com/kal.ai.4u/
 TikTok: https://www.tiktok.com/@production__ai
+Facebook: https://www.facebook.com/profile.php?id=61597060264852
 Contact (channel): simpleai339@gmail.com
 Contact (people): daniel.nahman@gmail.com, nshar1999@gmail.com
-Creators: Daniel Nahman (דניאל נחמן), AI product manager; Nir Sharon (ניר שרון), AI engineer.
+Creators: Daniel Nahman (דניאל נחמן), senior AI product manager at Wiliot; Nir Sharon (ניר שרון), AI engineer at Bright Data. Both previously worked at COMMIT.
 
 The homepage is static HTML with lang="he" dir="rtl". JavaScript (app.js) only toggles the mobile menu and copies email addresses. The content itself is in the HTML.
 
-There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Instagram is https://www.instagram.com/kal.ai.4u/. TikTok is https://www.tiktok.com/@production__ai.
+There is no custom domain and no CNAME in this repo. The official YouTube channel is https://www.youtube.com/@kal.ai.4u (channel ID UCvpu-wEnJoabzxN_hppQcaQ). Instagram is https://www.instagram.com/kal.ai.4u/. TikTok is https://www.tiktok.com/@production__ai. Facebook is https://www.facebook.com/profile.php?id=61597060264852.
 
 ---
 
@@ -35,10 +36,16 @@ AI קל · סרטונים קצרים בעברית
 4. Grok Bot מתקשר ללקוחות במקומכם — 437 צפיות, 11 לייקים, 1 תגובות, פורסם 2026-11-25: https://www.instagram.com/reel/DgLKQAzqGBo/
 5. Claude Whiteboards: לוח חכם בתוך קלוד — 400 צפיות, 17 לייקים, 12 תגובות, פורסם 2026-11-21: https://www.instagram.com/reel/DgA94tjEb7y/
 
+### סרטוני הסבר (https://nsharandroidnstudio.github.io/production-ai-site/#videos)
+הסברים קצרים על סוכני AI, כל כרטיס מקשר לסרטון בעמוד ההרצאות והסדנאות: מה זה MCP?; איך סוכן בוחר כלי; סוכנים והכלים שלהם; הלולאה של AutoResearch; אפשר לרמות AI?
+
 ### מי אנחנו (https://nsharandroidnstudio.github.io/production-ai-site/#about)
 דניאל וניר. אנחנו עובדים עם AI כל יום, ומסבירים אותו כמו שהיינו מסבירים להורים שלנו: לאט, בפשטות, ועם דוגמה מהחיים.
-- דניאל נחמן, מנהל מוצר AI. השיק יותר מ-20 מוצרי AI. אוהב לקחת דבר מסובך ולהפוך אותו לשלושה צעדים. LinkedIn: https://www.linkedin.com/in/daniel-nahman-990b09152
-- ניר שרון, מהנדס AI. בונה סוכני AI שעובדים בעולם האמיתי. זכה בפרס חדשנות על אפליקציה שמזהה מזגן מתמונה. LinkedIn: https://www.linkedin.com/in/nir-sharon-b76b2b27a
+- דניאל נחמן, מנהל מוצר בכיר ל-AI ב-Wiliot. השיק יותר מ-20 מוצרי AI. אוהב לקחת דבר מסובך ולהפוך אותו לשלושה צעדים. בעבר ב-COMMIT: השקת יותר מ-20 מוצרי GenAI וסוכנים ללקוחות B2B. למעלה מ-6 שנים, ממערכות בחיל האוויר ועד AI על AWS. תואר שני בהנדסת מערכות, תואר ראשון בהנדסת אווירונאוטיקה. LinkedIn: https://www.linkedin.com/in/daniel-nahman-990b09152
+- ניר שרון, מהנדס AI ב-Bright Data. בונה סוכני AI שעובדים בעולם האמיתי. בעבר ב-COMMIT: בניית סוכנים בפרודקשן ל-OCR, Text-to-SQL ו-Agentic RAG. זוכה פרס החדשנות של התאחדות השיווק הישראלית 2025, על אפליקציה שמזהה מזגן מתמונה. תואר ראשון במדעי המחשב באוניברסיטת רייכמן (2025), סטודנט ל-MBA באוניברסיטת תל אביב. LinkedIn: https://www.linkedin.com/in/nir-sharon-b76b2b27a
+
+### עקבו אחרי AI קל (https://nsharandroidnstudio.github.io/production-ai-site/#follow)
+קישורים לפייסבוק (https://www.facebook.com/profile.php?id=61597060264852), יוטיוב (https://www.youtube.com/@kal.ai.4u) ואינסטגרם (https://www.instagram.com/kal.ai.4u/).
 
 ### לארגונים ולקהילות (https://nsharandroidnstudio.github.io/production-ai-site/#orgs)
 מביאים את AI קל אליכם. לצוות, למתנ"ס, לבית הספר או לכנס. בשפה פשוטה, עם תרגול על בעיות אמיתיות.
@@ -50,7 +57,7 @@ AI קל · סרטונים קצרים בעברית
 בואו נדבר. ספרו לנו על הקבוצה שלכם, או על בעיה שתרצו שנפתור בסרטון.
 daniel.nahman@gmail.com
 nshar1999@gmail.com
-Footer: © 2026 דניאל נחמן וניר שרון · קישורים ליוטיוב, אינסטגרם וטיקטוק, הרצאות וסדנאות, שליחת מייל ומדיניות פרטיות
+Footer: © 2026 דניאל נחמן וניר שרון · קישורים ליוטיוב, אינסטגרם, טיקטוק ופייסבוק, הרצאות וסדנאות, שליחת מייל ומדיניות פרטיות
 
 ---
 
@@ -66,13 +73,13 @@ English (on the same page): AI Kal (AI קל) is a Hebrew channel about AI by Dan
 
 ---
 
-## Production AI page — https://nsharandroidnstudio.github.io/production-ai-site/he.html
+## AI קל: הרצאות וסדנאות — https://nsharandroidnstudio.github.io/production-ai-site/he.html
 
-This is an earlier Hebrew landing page still published on the same GitHub Pages site. It is branded "Production AI" (not AI קל). It is not an English translation of the homepage (a previous "English" nav link pointed at index.html, which is also Hebrew).
+This is the AI קל lectures and workshops page, published on the same GitHub Pages site. It is part of the AI קל brand and is linked from the homepage navigation and footer. It is not an English translation of the homepage (a previous "English" nav link pointed at index.html, which is also Hebrew).
 
-Title: Production AI | ניר שרון ודניאל נחמן
+Title: הרצאות וסדנאות | AI קל
 Description: הרצאות, סרטונים, סדנאות ובניית סוכני AI בהתאמה אישית עם ניר שרון ודניאל נחמן.
-Hero: מביאים AI לעבוד בפרודקשן. הרצאות, סרטונים, סדנאות ובניית סוכני AI, משני אנשי מקצוע שמפעילים אותם בעבודה היומיומית.
+Hero: AI קל · הרצאות וסדנאות. מביאים AI לעבוד בפרודקשן. הרצאות, סרטונים, סדנאות ובניית סוכני AI, משני אנשי מקצוע שמפעילים אותם בעבודה היומיומית.
 
 ### מה אנחנו עושים (https://nsharandroidnstudio.github.io/production-ai-site/he.html#what)
 הנדסת AI מעשית, מוסברת בפשטות ונבנית כמו שצריך.
@@ -127,4 +134,4 @@ Self-hosted MP4s on this page; the same channel also publishes on YouTube at htt
 בואו נבנה משהו. רוצים הרצאה, סדנה או סוכן למוצר שלכם?
 nshar1999@gmail.com
 daniel.nahman@gmail.com
-Footer: © 2026 Production AI · ניר שרון ודניאל נחמן
+Footer: © 2026 דניאל נחמן וניר שרון · AI קל
