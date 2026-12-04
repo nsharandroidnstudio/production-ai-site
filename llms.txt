@@ -10,12 +10,14 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 
 - [AI קל — homepage](https://nsharandroidnstudio.github.io/production-ai-site/): The top Instagram Reels, the founders, and lectures for organizations. Sections: reels, about, organizations, contact.
 - [מדיניות פרטיות / Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html): Privacy policy for the website and the internal kal publish app. Hebrew and English on one page.
-- [Production AI (he.html)](https://nsharandroidnstudio.github.io/production-ai-site/he.html): Earlier Hebrew page (still live) with lecture and workshop topics and five self-hosted explainer videos.
+- [AI קל: הרצאות וסדנאות (he.html)](https://nsharandroidnstudio.github.io/production-ai-site/he.html): Lectures and workshops from AI קל, with talk topics, the team's backgrounds, and five self-hosted explainer videos (also linked from the homepage).
 
 ## Homepage sections
 
 - [חמשת הרילז הכי נצפים (top Instagram Reels)](https://nsharandroidnstudio.github.io/production-ai-site/#reels): The five most-viewed Reels from @kal.ai.4u with view counts (as of 2026-12-01), each linking to Instagram.
-- [מי אנחנו](https://nsharandroidnstudio.github.io/production-ai-site/#about): Daniel Nahman and Nir Sharon.
+- [סרטוני הסבר](https://nsharandroidnstudio.github.io/production-ai-site/#videos): Five short self-hosted explainer videos on AI agents and MCP, linking to the lectures and workshops page.
+- [מי אנחנו](https://nsharandroidnstudio.github.io/production-ai-site/#about): Daniel Nahman and Nir Sharon, with their backgrounds.
+- [עקבו אחרינו](https://nsharandroidnstudio.github.io/production-ai-site/#follow): Follow links for Facebook, YouTube, and Instagram.
 - [לארגונים ולקהילות](https://nsharandroidnstudio.github.io/production-ai-site/#orgs): 45-minute lecture, half-day hands-on workshop, and deeper workshops on AI agents, MCP, and RAG for technical teams.
 - [דברו איתנו](https://nsharandroidnstudio.github.io/production-ai-site/#contact): Email contact for groups or video-topic requests.
 
@@ -38,8 +40,8 @@ These MP4s are in the repo and on the live site. Short Hebrew videos also go to 
 
 ## People
 
-- [דניאל נחמן (Daniel Nahman)](https://www.linkedin.com/in/daniel-nahman-990b09152): AI product manager. The site says he has launched more than 20 AI products; he.html also lists a senior AI product role at Wiliot and earlier work at COMMIT.
-- [ניר שרון (Nir Sharon)](https://www.linkedin.com/in/nir-sharon-b76b2b27a): AI engineer. The site says he builds production AI agents and won an innovation award for an app that identifies an air conditioner from a photo; he.html also lists an AI engineering role at Bright Data.
+- [דניאל נחמן (Daniel Nahman)](https://www.linkedin.com/in/daniel-nahman-990b09152): Senior AI product manager at Wiliot. Previously at COMMIT, where he launched more than 20 GenAI products and agents for B2B customers. More than 6 years of experience, from Israeli Air Force systems to AI on AWS. MSc in systems engineering, BSc in aeronautical engineering. Co-founder of AI קל.
+- [ניר שרון (Nir Sharon)](https://www.linkedin.com/in/nir-sharon-b76b2b27a): AI engineer at Bright Data. Previously at COMMIT, building production agents for OCR, Text-to-SQL, and Agentic RAG. Winner of the 2025 Israeli Marketing Association innovation award for an app that identifies an air conditioner from a photo. BSc in computer science from Reichman University (2025); MBA student at Tel Aviv University. Co-founder of AI קל.
 
 ## Optional
 
