@@ -8,7 +8,7 @@ This is a static HTML site on GitHub Pages. There is no build step and no custom
 
 ## Pages
 
-- [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — the top Reels, explainer videos, the founders with their backgrounds, follow links (Facebook, YouTube, Instagram), and a contact section for organizations.
+- [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — the top Reels, the founders with their backgrounds, follow links (Facebook, YouTube, Instagram), and a contact section for organizations.
 - [Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html) (`privacy.html`) — Hebrew and English on one page, including the internal kal publish app.
 - [Lectures and workshops](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — AI קל lectures and workshops: talk topics, the team's backgrounds, and five self-hosted explainer videos, which the homepage also links to.
 

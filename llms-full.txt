@@ -27,7 +27,7 @@ Description: סרטונים קצרים בעברית שמראים איך הפיצ
 AI קל · סרטונים קצרים בעברית
 בינה מלאכותית לבעיות של כל יום
 אתם כבר מדברים עם הצ'אט. אנחנו מראים מה עוד מסתתר בו: משימות שרצות לבד, פרויקטים שזוכרים הכל, וכלים שנבנים בשבילכם. בלי מילים מסובכות.
-Primary follow buttons: Facebook (https://www.facebook.com/profile.php?id=61597060264852), YouTube (https://www.youtube.com/@kal.ai.4u), Instagram (https://www.instagram.com/kal.ai.4u/). The hero art is a phone frame of the leading Instagram Reel, "דאשבורד הוצאות שמתעדכן לבד מהבנק ומהאשראי", linking to https://www.instagram.com/reel/DgFxm0jmStk/.
+Primary follow buttons: Facebook (https://www.facebook.com/profile.php?id=61597060264852), YouTube (https://www.youtube.com/@kal.ai.4u), Instagram (https://www.instagram.com/kal.ai.4u/), TikTok (https://www.tiktok.com/@production__ai). The hero art is a phone frame of the leading Instagram Reel, "דאשבורד הוצאות שמתעדכן לבד מהבנק ומהאשראי", linking to https://www.instagram.com/reel/DgFxm0jmStk/.
 
 ### חמשת הרילז הכי נצפים (https://nsharandroidnstudio.github.io/production-ai-site/#reels)
 הרילז שהכי הרבה אנשים ראו ב-@kal.ai.4u באינסטגרם (https://www.instagram.com/kal.ai.4u/). מספרים נכון ל-1 בדצמבר 2026; צפיות לפי נתוני אינסטגרם.
@@ -37,16 +37,13 @@ Primary follow buttons: Facebook (https://www.facebook.com/profile.php?id=615970
 4. Grok Bot מתקשר ללקוחות במקומכם — 437 צפיות, 11 לייקים, 1 תגובות, פורסם 2026-11-25: https://www.instagram.com/reel/DgLKQAzqGBo/
 5. Claude Whiteboards: לוח חכם בתוך קלוד — 400 צפיות, 17 לייקים, 12 תגובות, פורסם 2026-11-21: https://www.instagram.com/reel/DgA94tjEb7y/
 
-### סרטוני הסבר (https://nsharandroidnstudio.github.io/production-ai-site/#videos)
-הסברים קצרים על סוכני AI, כל כרטיס מקשר לסרטון בעמוד ההרצאות והסדנאות: מה זה MCP?; איך סוכן בוחר כלי; סוכנים והכלים שלהם; הלולאה של AutoResearch; אפשר לרמות AI?
-
 ### מי אנחנו (https://nsharandroidnstudio.github.io/production-ai-site/#about)
 דניאל וניר. אנחנו עובדים עם AI כל יום, ומסבירים אותו כמו שהיינו מסבירים להורים שלנו: לאט, בפשטות, ועם דוגמה מהחיים.
 - דניאל נחמן, מנהל מוצר בכיר ל-AI ב-Wiliot. השיק יותר מ-20 מוצרי AI. אוהב לקחת דבר מסובך ולהפוך אותו לשלושה צעדים. בעבר ב-COMMIT: השקת יותר מ-20 מוצרי GenAI וסוכנים ללקוחות B2B. למעלה מ-6 שנים, ממערכות בחיל האוויר ועד AI על AWS. תואר שני בהנדסת מערכות, תואר ראשון בהנדסת אווירונאוטיקה. LinkedIn: https://www.linkedin.com/in/daniel-nahman-990b09152
 - ניר שרון, מהנדס AI ב-Bright Data. בונה סוכני AI שעובדים בעולם האמיתי. בעבר ב-COMMIT: בניית סוכנים בפרודקשן ל-OCR, Text-to-SQL ו-Agentic RAG. זוכה פרס החדשנות של התאחדות השיווק הישראלית 2025, על אפליקציה שמזהה מזגן מתמונה. תואר ראשון במדעי המחשב באוניברסיטת רייכמן (2025), סטודנט ל-MBA באוניברסיטת תל אביב. LinkedIn: https://www.linkedin.com/in/nir-sharon-b76b2b27a
 
 ### עקבו אחרי AI קל (https://nsharandroidnstudio.github.io/production-ai-site/#follow)
-קישורים לפייסבוק (https://www.facebook.com/profile.php?id=61597060264852), יוטיוב (https://www.youtube.com/@kal.ai.4u) ואינסטגרם (https://www.instagram.com/kal.ai.4u/).
+קישורים לפייסבוק (https://www.facebook.com/profile.php?id=61597060264852), יוטיוב (https://www.youtube.com/@kal.ai.4u) אינסטגרם (https://www.instagram.com/kal.ai.4u/) וטיקטוק (https://www.tiktok.com/@production__ai).
 
 ### לארגונים ולקהילות (https://nsharandroidnstudio.github.io/production-ai-site/#orgs)
 מביאים את AI קל אליכם. לצוות, למתנ"ס, לבית הספר או לכנס. בשפה פשוטה, עם תרגול על בעיות אמיתיות.
