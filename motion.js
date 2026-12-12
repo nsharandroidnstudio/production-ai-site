@@ -69,6 +69,20 @@
         p.hidden = !on;
         p.classList.toggle('active', on);
       });
+      const live = panels[activeIdx];
+      if (live && !reduce) {
+        live.querySelectorAll('[data-count]').forEach((el) => {
+          const to = Number(el.dataset.count); const pre = el.dataset.prefix || '';
+          const keep = el.querySelector('small'); const t0 = performance.now() + 1100; const dur = 1100;
+          const fmt = (v) => pre + Math.round(v).toLocaleString('en-US');
+          const tick = (now) => {
+            const k = Math.min(1, Math.max(0, (now - t0) / dur)); const e = 1 - Math.pow(1 - k, 3);
+            el.firstChild.nodeValue = fmt(to * e);
+            if (k < 1) requestAnimationFrame(tick);
+          };
+          if (el.firstChild && el.firstChild.nodeType === 3) { el.firstChild.nodeValue = fmt(0); requestAnimationFrame(tick); }
+        });
+      }
       if (userTriggered && window.umami && typeof window.umami.track === 'function') {
         window.umami.track('LabTab', { theme });
       }
@@ -77,7 +91,7 @@
     const schedule = () => {
       clearTimeout(timer);
       if (reduce || paused) return;
-      timer = setTimeout(() => { showScene(activeIdx + 1, false); schedule(); }, 6500);
+      timer = setTimeout(() => { showScene(activeIdx + 1, false); schedule(); }, 9000);
     };
 
     tabs.forEach((tab, i) => {
