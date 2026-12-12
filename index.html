@@ -16,15 +16,15 @@
 <meta property="og:site_name" content="AI קל">
 <meta property="og:locale" content="he_IL">
 <meta property="og:url" content="https://nsharandroidnstudio.github.io/production-ai-site/">
-<meta property="og:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-og.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="הלוגו של AI קל">
+<meta property="og:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-studio-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="575">
+<meta property="og:image:alt" content="קל AI בגובה העיניים — דניאל נחמן וניר שרון">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI קל · בגובה העיניים">
 <meta name="twitter:description" content="בינה מלאכותית לבעיות של כל יום, בלי מילים מסובכות.">
-<meta name="twitter:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-og.png">
+<meta name="twitter:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-studio-cover.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="img/ai-kal-mark.svg" type="image/svg+xml">
@@ -43,8 +43,7 @@
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+t.src=v;s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1754453599580702');
 fbq('track', 'PageView');
@@ -55,11 +54,12 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 <body>
-<a class="skip-link" href="#reels">דילוג לתוכן</a>
+<a class="skip-link" href="#lab">דילוג לתוכן</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="AI קל, לעמוד הבית"><img class="brand-mark" src="img/ai-kal-mark.svg" alt="" width="40" height="40"><span class="brand-word"><span lang="en">AI</span> <span class="kal">קל</span></span></a>
     <nav class="nav" id="nav" aria-label="ניווט ראשי">
+      <a href="#lab">הדגמות חיות</a>
       <a href="#reels">סרטונים מובילים</a>
       <a href="#community">מדריכים בחינם</a>
       <a href="#about">מי אנחנו</a>
@@ -73,6 +73,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
 
 <main id="top">
   <section class="hero">
+    <canvas class="hero-canvas" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">AI קל · דניאל נחמן וניר שרון</p>
@@ -112,6 +113,180 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
     </div>
   </section>
 
+  <section class="section lab-section" id="lab" data-theme="emerald">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">התנסו בעצמכם · בלי קוד</p>
+        <h2 class="h2">תבחרו כאב יומיומי — ותראו איך AI פותר אותו</h2>
+        <p>לחצו על אחד המקרים כדי לראות את התוצאה החיה שאנחנו מלמדים לבנות תוך דקות.</p>
+      </div>
+
+      <div class="lab-shell" role="region" aria-label="הדגמה אינטראקטיבית של פתרונות AI">
+        <div class="lab-glow" aria-hidden="true"></div>
+
+        <div class="lab-tabs" role="tablist" aria-label="בחירת בעיה יומיומית">
+          <button class="lab-tab active" type="button" role="tab" aria-selected="true" data-scene="0" data-theme="emerald">
+            <span class="lab-tab-ico" aria-hidden="true">₪</span>
+            <span>הוצאות מהבנק</span>
+            <span class="lab-tab-bar" aria-hidden="true"></span>
+          </button>
+          <button class="lab-tab" type="button" role="tab" aria-selected="false" data-scene="1" data-theme="violet">
+            <span class="lab-tab-ico" aria-hidden="true">📄</span>
+            <span>חוזה שכירות</span>
+            <span class="lab-tab-bar" aria-hidden="true"></span>
+          </button>
+          <button class="lab-tab" type="button" role="tab" aria-selected="false" data-scene="2" data-theme="amber">
+            <span class="lab-tab-ico" aria-hidden="true">🧾</span>
+            <span>השוואת ביטוחים</span>
+            <span class="lab-tab-bar" aria-hidden="true"></span>
+          </button>
+          <button class="lab-tab" type="button" role="tab" aria-selected="false" data-scene="3" data-theme="sky">
+            <span class="lab-tab-ico" aria-hidden="true">🗓</span>
+            <span>פגישה למצגת</span>
+            <span class="lab-tab-bar" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <div class="lab-stage">
+          <!-- Scene 0: Bank Expenses Dashboard -->
+          <div class="lab-panel active" role="tabpanel" data-scene-panel="0">
+            <div class="lab-info">
+              <span class="lab-kicker">01 · כסף בשליטה</span>
+              <h3>דאשבורד הוצאות שמתעדכן לבד</h3>
+              <p>מחברים בהרשאת צפייה בלבד, בלי להוריד קובצי אקסל ובלי לתת סיסמה לבנק — ומקבלים התראה מיידית על חיובים כפולים ומנויים שנשכחו.</p>
+              <div class="lab-chips">
+                <span>בלי אקסל</span>
+                <span>צפייה בלבד</span>
+                <span>נבנה ב-4 דקות</span>
+              </div>
+              <a class="btn btn-wa" data-wa-community href="#community">קבלו את המדריך + הפרומפט בחינם ←</a>
+            </div>
+            <div class="lab-visual">
+              <div class="mock-card mock-finance">
+                <div class="mock-top">
+                  <span class="mock-dot-live">מתעדכן חי</span>
+                  <span class="mock-label">הוצאות החודש · בנק ואשראי</span>
+                </div>
+                <div class="mock-kpi-row">
+                  <div class="mock-kpi"><small>סה"כ הוצאות</small><strong>₪8,420</strong></div>
+                  <div class="mock-kpi good"><small>מול חודש קודם</small><strong>-6%</strong></div>
+                </div>
+                <div class="mock-bars" aria-hidden="true">
+                  <span style="--h:42%"></span><span style="--h:76%"></span><span style="--h:54%"></span><span style="--h:92%"></span><span style="--h:63%"></span><span style="--h:48%"></span><span style="--h:81%"></span>
+                </div>
+                <div class="mock-alert">
+                  <span class="mock-alert-icon" aria-hidden="true">!</span>
+                  <div><b>חיוב כפול זוהה אוטומטית</b><span>Netflix · ₪54.90 חויב פעמיים החודש</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scene 1: Rental Contract Scanner -->
+          <div class="lab-panel" role="tabpanel" data-scene-panel="1" hidden>
+            <div class="lab-info">
+              <span class="lab-kicker">02 · בירוקרטיה בלי מלכודות</span>
+              <h3>מצלמים חוזה שכירות — ומגלים סעיפים בעייתיים</h3>
+              <p>מעלים תמונה או PDF של החוזה ומבקשים מה-AI לסמן סעיפים חריגים לטובת המשכיר, לנסח תיקונים מנומסים ולשמור על הכסף שלכם.</p>
+              <div class="lab-chips">
+                <span>מציל אלפי ₪</span>
+                <span>עובד בעברית</span>
+                <span>תוך 60 שניות</span>
+              </div>
+              <a class="btn btn-wa" data-wa-community href="#community">קבלו את הפרומפט לבדיקת חוזים ←</a>
+            </div>
+            <div class="lab-visual">
+              <div class="mock-card mock-scan">
+                <div class="scan-beam" aria-hidden="true"></div>
+                <div class="mock-top">
+                  <span class="mock-pill violet">סריקת חוזה פעילה</span>
+                  <span class="mock-label">חוזה_שכירות_2026.pdf</span>
+                </div>
+                <div class="scan-lines">
+                  <div class="scan-line ok"><span>סעיף 4 · תקופת השכירות</span><em>תקין ✓</em></div>
+                  <div class="scan-line warn"><span>סעיף 14 · הצמדה למדד ללא תקרה</span><em>חריג !</em></div>
+                  <div class="scan-line warn"><span>סעיף 22 · קנס יציאה של 3 חודשים</span><em>למשא ומתן !</em></div>
+                  <div class="scan-line ok"><span>סעיף 29 · ביטוח מבנה</span><em>תקין ✓</em></div>
+                </div>
+                <div class="mock-footer-pill">נוסח תיקון מנומס מוכן לשליחה לבעל הדירה ✓</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scene 2: Insurance Comparison -->
+          <div class="lab-panel" role="tabpanel" data-scene-panel="2" hidden>
+            <div class="lab-info">
+              <span class="lab-kicker">03 · מפסיקים לצאת פראיירים</span>
+              <h3>השוואת פוליסות ביטוח ב-2 דקות</h3>
+              <p>זורקים ל-AI שתי הצעות ביטוח רכב או דירה — הוא משווה אותיות קטנות, השתתפות עצמית וכיסויים, ומכין תסריט שיחה להוזלת המחיר.</p>
+              <div class="lab-chips">
+                <span>אותיות קטנות</span>
+                <span>חיסכון שנתי</span>
+                <span>חינם לגמרי</span>
+              </div>
+              <a class="btn btn-wa" data-wa-community href="#community">קבלו את ערכת החיסכון בוואטסאפ ←</a>
+            </div>
+            <div class="lab-visual">
+              <div class="mock-card mock-save">
+                <div class="mock-top">
+                  <span class="mock-pill amber">השוואת כיסוי זהה</span>
+                  <span class="mock-label">ביטוח מקיף + חובה</span>
+                </div>
+                <div class="save-rows">
+                  <div class="save-row">
+                    <span>הפוליסה הנוכחית</span>
+                    <div class="save-track"><span class="save-fill old" style="--w:94%"></span></div>
+                    <strong>₪4,800</strong>
+                  </div>
+                  <div class="save-row">
+                    <span>הצעה מתחרה (זהה)</span>
+                    <div class="save-track"><span class="save-fill new" style="--w:65%"></span></div>
+                    <strong>₪3,340</strong>
+                  </div>
+                </div>
+                <div class="save-badge">
+                  <small>חיסכון שנתי שנמצא</small>
+                  <b>₪1,460 בשנה</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scene 3: Meeting to Deck -->
+          <div class="lab-panel" role="tabpanel" data-scene-panel="3" hidden>
+            <div class="lab-info">
+              <span class="lab-kicker">04 · מנצחים בעבודה</span>
+              <h3>מהקלטת פגישה לסיכום משימות ומצגת</h3>
+              <p>במקום לבזבז שעה אחרי כל ישיבה, הופכים הקלטה או תמלול לרשימת החלטות מסודרת, מייל המשך ומבנה מצגת מוכן לצוות.</p>
+              <div class="lab-chips">
+                <span>חוסך 4 שעות בשבוע</span>
+                <span>מתאים לכל צוות</span>
+                <span>בעברית טבעית</span>
+              </div>
+              <a class="btn btn-primary" href="he.html">לסדנאות AI לארגונים ←</a>
+            </div>
+            <div class="lab-visual">
+              <div class="mock-card mock-meeting">
+                <div class="mock-top">
+                  <span class="mock-pill sky">42 דקות הקלטה → 30 שניות</span>
+                  <span class="mock-label">סיכום ישיבת צוות</span>
+                </div>
+                <div class="eq-bars" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="meeting-out">
+                  <div><b>✓ 4 החלטות מרכזיות</b><span>סוכמו לפי בעלים ותאריך יעד</span></div>
+                  <div><b>✓ 6 שקפים למצגת הנהלה</b><span>מוכנים להדבקה ב-Slides / PowerPoint</span></div>
+                  <div><b>✓ טיוטת מייל המשך</b><span>מוכנה לשליחה לכל המשתתפים</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="reels">
     <div class="wrap">
       <div class="sec-head">
@@ -122,6 +297,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <a class="reel" href="https://www.instagram.com/reel/DgFxm0jmStk/" target="_blank" rel="noopener" aria-label="דאשבורד הוצאות שמתעדכן לבד מהבנק ומהאשראי">
           <span class="reel-thumb">
             <img src="img/reels/reel-1.webp" alt="דאשבורד הוצאות שמתעדכן לבד מהבנק ומהאשראי" width="360" height="640" loading="lazy">
+            <span class="card-sheen" aria-hidden="true"></span>
             <span class="reel-rank">#1 הכי ויראלי</span>
             <span class="reel-views"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span>22K+ צפיות</span></span>
             <span class="reel-play" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -135,6 +311,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <a class="reel" href="https://www.instagram.com/reel/DeUc0dboCXl/" target="_blank" rel="noopener" aria-label="איך קלוד עזר למצוא שמלת כלה באיטליה">
           <span class="reel-thumb">
             <img src="img/reels/reel-2.webp" alt="איך קלוד עזר למצוא שמלת כלה באיטליה" width="360" height="640" loading="lazy">
+            <span class="card-sheen" aria-hidden="true"></span>
             <span class="reel-rank">#2 סיפור אמיתי</span>
             <span class="reel-views"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span>2K+ צפיות</span></span>
             <span class="reel-play" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -148,6 +325,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <a class="reel" href="https://www.instagram.com/reel/DgVR-ehR9Ge/" target="_blank" rel="noopener" aria-label="האמת על ה-AI בתוך GTA 6">
           <span class="reel-thumb">
             <img src="img/reels/reel-3.webp" alt="האמת על ה-AI בתוך GTA 6" width="360" height="640" loading="lazy">
+            <span class="card-sheen" aria-hidden="true"></span>
             <span class="reel-rank">#3 ניפוץ מיתוס</span>
             <span class="reel-views"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span>1.9K+ צפיות</span></span>
             <span class="reel-play" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -165,7 +343,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
 
   <section class="section" id="community">
     <div class="wrap">
-      <div class="community-box">
+      <div class="community-box spotlight">
         <div>
           <span class="community-badge">חינם · קבוצת וואטסאפ שקטה</span>
           <h2>כל המדריכים, הפרומפטים והכלים שלנו — במקום אחד</h2>
@@ -193,8 +371,17 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
           <h2 class="h2">מי עומד מאחורי AI קל</h2>
           <p>אנחנו בונים מוצרי AI בפרודקשן כל יום — ומסבירים אותם בגובה העיניים, כמו שהיינו מסבירים להורים ולחברים שלנו.</p>
         </div>
+
+        <figure class="studio-frame spotlight">
+          <div class="studio-media">
+            <img src="img/ai-kal-studio-cover.jpg" alt="דניאל נחמן וניר שרון באולפן של קל AI בגובה העיניים" width="1024" height="575" loading="lazy">
+            <span class="studio-vignette" aria-hidden="true"></span>
+            <span class="studio-pill"><span class="studio-dot" aria-hidden="true"></span>בגובה העיניים · דניאל וניר</span>
+          </div>
+        </figure>
+
         <div class="people">
-          <div class="person">
+          <div class="person spotlight">
             <img class="avatar" src="img/daniel.jpg" alt="דניאל נחמן" width="500" height="500" loading="lazy">
             <div class="person-body">
               <div class="person-head">
@@ -210,7 +397,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
               <a href="https://www.linkedin.com/in/daniel-nahman-990b09152" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"/><path d="M8 11l0 5"/><path d="M8 8l0 .01"/><path d="M12 16l0 -5"/><path d="M16 16v-3a2 2 0 0 0 -4 0"/></svg>לינקדאין</a>
             </div>
           </div>
-          <div class="person">
+          <div class="person spotlight">
             <img class="avatar" src="img/nir.png" alt="ניר שרון" width="500" height="500" loading="lazy">
             <div class="person-body">
               <div class="person-head">
@@ -248,7 +435,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         </div>
       </div>
 
-      <div class="contact" id="contact">
+      <div class="contact spotlight" id="contact">
         <h2 class="h2 small">בואו נדבר</h2>
         <p class="muted">רוצים הרצאה, סדנה לארגון, שיתוף פעולה או להציע בעיה לסרטון הבא? השאירו פרטים ונחזור אליכם מהר.</p>
 
@@ -325,7 +512,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         "width": 512,
         "height": 512
       },
-      "image": "https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-og.png",
+      "image": "https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-studio-cover.jpg",
       "description": "סרטונים קצרים, מדריכים מוכנים בעברית והרצאות פרקטיות על איך לפתור בעיות יומיומיות עם ChatGPT, Claude ו-Gemini. עם דניאל נחמן וניר שרון.",
       "email": "daniel.nahman@gmail.com",
       "sameAs": [

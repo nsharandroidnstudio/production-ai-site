@@ -14,15 +14,15 @@
 <meta property="og:site_name" content="AI קל">
 <meta property="og:locale" content="he_IL">
 <meta property="og:url" content="https://nsharandroidnstudio.github.io/production-ai-site/he.html">
-<meta property="og:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-og.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="הלוגו של AI קל">
+<meta property="og:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-studio-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="575">
+<meta property="og:image:alt" content="קל AI בגובה העיניים — דניאל נחמן וניר שרון">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="הרצאות וסדנאות | AI קל">
 <meta name="twitter:description" content="הרצאות, סדנאות ובניית סוכני AI בהתאמה אישית עם דניאל נחמן וניר שרון.">
-<meta name="twitter:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-og.png">
+<meta name="twitter:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-studio-cover.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="img/ai-kal-mark.svg" type="image/svg+xml">
@@ -41,8 +41,7 @@
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+t.src=v;s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1754453599580702');
 fbq('track', 'PageView');
@@ -58,6 +57,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="AI קל, לעמוד הבית"><img class="brand-mark" src="img/ai-kal-mark.svg" alt="" width="40" height="40"><span class="brand-word"><span lang="en">AI</span> <span class="kal">קל</span></span></a>
     <nav class="nav" id="nav" aria-label="ניווט ראשי">
+      <a href="index.html#lab">הדגמות חיות</a>
       <a href="index.html#reels">סרטונים מובילים</a>
       <a href="index.html#community">מדריכים בחינם</a>
       <a href="#team">מי אנחנו</a>
@@ -71,6 +71,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
 
 <main>
   <section class="hero pro-hero">
+    <canvas class="hero-canvas" aria-hidden="true"></canvas>
     <div class="wrap">
       <p class="eyebrow">AI קל לארגונים · הרצאות, סדנאות ופיתוח סוכנים</p>
       <h1>מביאים AI <span class="mark">לעבוד באמת</span> בצוות שלכם</h1>
@@ -94,22 +95,22 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <p>בוחרים את רמת העומק לפי הקהל — מצוותי תפעול, שיווק והנהלה ועד מהנדסי תוכנה.</p>
       </div>
       <div class="tracks">
-        <div class="track-card">
+        <div class="track-card spotlight">
           <span class="tag">לארגונים וצוותים לא-טכניים</span>
           <h3>פרודוקטיביות יומיומית עם AI</h3>
           <p>הרצאה (45–60 דקות) או סדנה מעשית (חצי יום) שמראה לעובדים ומנהלים איך לחסוך שעות בשבוע על מיילים, מצגות, דוחות, אקסלים ומחקר — בלי מילה אחת של קוד.</p>
         </div>
-        <div class="track-card">
+        <div class="track-card spotlight">
           <span class="tag">לצוותי פיתוח, מוצר ו-R&amp;D</span>
           <h3>הנדסת AI וסוכנים בפרודקשן</h3>
           <p>סדנאות עומק וייעוץ מעשי על ארכיטקטורת סוכנים, <span class="ltr">MCP</span>, <span class="ltr">Agentic RAG</span>, הערכת איכות ואבטחת סוכנים — עם דוגמאות וקוד עובד מהשטח.</p>
         </div>
       </div>
       <div class="grid offers">
-        <div class="card"><h3>הרצאות</h3><p>הרצאות חדות עם דמואים חיים לצוותים, ימי חברה, מיטאפים וכנסים.</p></div>
-        <div class="card"><h3>סדנאות מעשיות</h3><p>למידה בידיים — כל משתתף יוצא עם כלים ותהליכי עבודה שעובדים למחרת בבוקר.</p></div>
-        <div class="card"><h3>סדנאות טכניות</h3><p>בניית סוכן עובד מקצה לקצה כולל כלים, <span class="ltr">Eval</span> ו-<span class="ltr">Tracing</span>.</p></div>
-        <div class="card"><h3>סוכנים בהתאמה אישית</h3><p>אפיון, פיתוח והטמעה של סוכני AI למוצר או לארגון שלכם.</p></div>
+        <div class="card spotlight"><h3>הרצאות</h3><p>הרצאות חדות עם דמואים חיים לצוותים, ימי חברה, מיטאפים וכנסים.</p></div>
+        <div class="card spotlight"><h3>סדנאות מעשיות</h3><p>למידה בידיים — כל משתתף יוצא עם כלים ותהליכי עבודה שעובדים למחרת בבוקר.</p></div>
+        <div class="card spotlight"><h3>סדנאות טכניות</h3><p>בניית סוכן עובד מקצה לקצה כולל כלים, <span class="ltr">Eval</span> ו-<span class="ltr">Tracing</span>.</p></div>
+        <div class="card spotlight"><h3>סוכנים בהתאמה אישית</h3><p>אפיון, פיתוח והטמעה של סוכני AI למוצר או לארגון שלכם.</p></div>
       </div>
     </div>
   </section>
@@ -121,15 +122,15 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <p>כל נושא מותאם אישית לעולם התוכן של הארגון — כהרצאה (45 דק') או סדנה מעשית (חצי יום).</p>
       </div>
       <div class="grid topics">
-        <div class="card"><span class="tag">הרצאה / סדנה · לכל הארגון</span><h3>עבודה חכמה עם AI ביום-יום</h3><p>איך הופכים את ChatGPT, Claude ו-Gemini לעוזר אישי לסיכומי פגישות, מצגות, ניתוח נתונים ואוטומציות פשוטות.</p></div>
-        <div class="card"><span class="tag">סדנה · טכני</span><h3>בונים את הסוכן הראשון</h3><p>מקריאת LLM פשוטה ועד סוכן שמשתמש בכלים: פרומפטים, לולאות ופלט מובנה על AWS Bedrock.</p></div>
-        <div class="card"><span class="tag">הרצאה · טכני</span><h3>MCP בפשטות</h3><p>מהו Model Context Protocol, איך סכמות כלים מכוונות סוכן, ואיך מחברים מערכות ארגוניות בבטחה.</p></div>
-        <div class="card"><span class="tag">סדנה · טכני</span><h3>Agentic RAG</h3><p>מאגרי ידע, סינון לפי מטא-דאטה, איכות שליפה, ומתי סוכן צריך לחפש ולא לנחש.</p></div>
-        <div class="card"><span class="tag">סדנה · טכני</span><h3>סוכני Text-to-SQL</h3><p>נותנים למשתמשים לא טכניים לחקור נתונים בשפה חופשית, עם מנגנוני הגנה ששומרים על שאילתות בטוחות.</p></div>
-        <div class="card"><span class="tag">הרצאה · טכני</span><h3>Prompt injection ואבטחת סוכנים</h3><p>דמואים חיים של איך מרמים סוכנים, וההגנות שעומדות בפרודקשן.</p></div>
-        <div class="card"><span class="tag">סדנה · טכני</span><h3>הערכת איכות, tracing ותצפית</h3><p>מודדים איכות סוכן לפני ואחרי ההשקה עם eval-driven design ו-tracing בסגנון Langfuse.</p></div>
-        <div class="card"><span class="tag">הרצאה · מוצר וטק</span><h3>מ-PoC לפרודקשן</h3><p>הצד המוצרי: הגדרת פיצ'רי GenAI, הגעה ליותר מ-90% דיוק, והשקה עם צוות רב-תחומי.</p></div>
-        <div class="card"><span class="tag">הרצאה · טכני</span><h3>סוכני קוד ולולאות אוטונומיות</h3><p>איך סוכנים קוראים, עורכים ומשפרים קוד לבד, ואיך מכניסים אותם לעבודה בצוות שלכם.</p></div>
+        <div class="card spotlight"><span class="tag">הרצאה / סדנה · לכל הארגון</span><h3>עבודה חכמה עם AI ביום-יום</h3><p>איך הופכים את ChatGPT, Claude ו-Gemini לעוזר אישי לסיכומי פגישות, מצגות, ניתוח נתונים ואוטומציות פשוטות.</p></div>
+        <div class="card spotlight"><span class="tag">סדנה · טכני</span><h3>בונים את הסוכן הראשון</h3><p>מקריאת LLM פשוטה ועד סוכן שמשתמש בכלים: פרומפטים, לולאות ופלט מובנה על AWS Bedrock.</p></div>
+        <div class="card spotlight"><span class="tag">הרצאה · טכני</span><h3>MCP בפשטות</h3><p>מהו Model Context Protocol, איך סכמות כלים מכוונות סוכן, ואיך מחברים מערכות ארגוניות בבטחה.</p></div>
+        <div class="card spotlight"><span class="tag">סדנה · טכני</span><h3>Agentic RAG</h3><p>מאגרי ידע, סינון לפי מטא-דאטה, איכות שליפה, ומתי סוכן צריך לחפש ולא לנחש.</p></div>
+        <div class="card spotlight"><span class="tag">סדנה · טכני</span><h3>סוכני Text-to-SQL</h3><p>נותנים למשתמשים לא טכניים לחקור נתונים בשפה חופשית, עם מנגנוני הגנה ששומרים על שאילתות בטוחות.</p></div>
+        <div class="card spotlight"><span class="tag">הרצאה · טכני</span><h3>Prompt injection ואבטחת סוכנים</h3><p>דמואים חיים של איך מרמים סוכנים, וההגנות שעומדות בפרודקשן.</p></div>
+        <div class="card spotlight"><span class="tag">סדנה · טכני</span><h3>הערכת איכות, tracing ותצפית</h3><p>מודדים איכות סוכן לפני ואחרי ההשקה עם eval-driven design ו-tracing בסגנון Langfuse.</p></div>
+        <div class="card spotlight"><span class="tag">הרצאה · מוצר וטק</span><h3>מ-PoC לפרודקשן</h3><p>הצד המוצרי: הגדרת פיצ'רי GenAI, הגעה ליותר מ-90% דיוק, והשקה עם צוות רב-תחומי.</p></div>
+        <div class="card spotlight"><span class="tag">הרצאה · טכני</span><h3>סוכני קוד ולולאות אוטונומיות</h3><p>איך סוכנים קוראים, עורכים ומשפרים קוד לבד, ואיך מכניסים אותם לעבודה בצוות שלכם.</p></div>
       </div>
     </div>
   </section>
@@ -155,8 +156,17 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <h2 class="h2">מי מעביר את ההרצאות</h2>
         <p>שני אנשי מקצוע מהתעשייה — חשיבה מוצרית יחד עם ביצוע הנדסי.</p>
       </div>
+
+      <figure class="studio-frame spotlight">
+        <div class="studio-media">
+          <img src="img/ai-kal-studio-cover.jpg" alt="דניאל נחמן וניר שרון באולפן של קל AI בגובה העיניים" width="1024" height="575" loading="lazy">
+          <span class="studio-vignette" aria-hidden="true"></span>
+          <span class="studio-pill"><span class="studio-dot" aria-hidden="true"></span>מרצים ומנחים · דניאל וניר</span>
+        </div>
+      </figure>
+
       <div class="grid people">
-        <div class="card person">
+        <div class="card person spotlight">
           <img src="img/daniel.jpg" alt="דניאל נחמן" width="500" height="500" loading="lazy">
           <div class="person-body">
             <div class="person-head">
@@ -171,7 +181,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
             <a href="https://www.linkedin.com/in/daniel-nahman-990b09152/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"/><path d="M8 11l0 5"/><path d="M8 8l0 .01"/><path d="M12 16l0 -5"/><path d="M16 16v-3a2 2 0 0 0 -4 0"/></svg>לינקדאין</a>
           </div>
         </div>
-        <div class="card person">
+        <div class="card person spotlight">
           <img src="img/nir.png" alt="ניר שרון" width="500" height="500" loading="lazy">
           <div class="person-body">
             <div class="person-head">
@@ -197,7 +207,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
         <h2 class="h2">בואו נתאים הרצאה או סדנה לצוות שלכם</h2>
         <p>השאירו פרטים ונחזור אליכם תוך יום עסקים אחד עם הצעה מותאמת.</p>
       </div>
-      <div class="contact">
+      <div class="contact spotlight">
         <form class="lead-form" novalidate>
           <div class="field">
             <label for="p-name">שם מלא וארגון *</label>
