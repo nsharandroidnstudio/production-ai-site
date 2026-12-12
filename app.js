@@ -2,7 +2,7 @@
 (function () {
   // === הגדרות מהירות (מלאו פעם אחת וזה עובד בכל האתר!) ===
   // 1. הדביקו כאן את קישור ההזמנה לקבוצת הוואטסאפ השקטה שלכם (למשל https://chat.whatsapp.com/XXXX)
-  const WHATSAPP_COMMUNITY_URL = 'https://chat.whatsapp.com/REPLACE_WITH_YOUR_GROUP_LINK';
+  const WHATSAPP_COMMUNITY_URL = 'https://chat.whatsapp.com/EZ8c7hQmsJVHEeCH7O7f2h?s=cl&p=i&iam=2';
   // 2. מספר הטלפון לפניות וואטסאפ ישירות (בפורמט בינלאומי בלי +, למשל 972501234567)
   const WHATSAPP_DIRECT_PHONE = '972500000000';
   // 3. אופציונלי (מומלץ): כתובת Formspree/Web3Forms לקבלת פניות ישירות למייל בלי לפתוח אפליקציית מייל
