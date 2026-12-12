@@ -255,7 +255,71 @@ main > .policy { padding-block: 72px 96px; }
   .person, .card.person { flex-direction: column; }
   .contact { padding: 22px; }
 }
+/* ===== motion layer (paired with motion.js; all of it switches off for reduced motion) ===== */
+.scroll-progress { position: fixed; top: 0; inset-inline: 0; height: 3px; z-index: 60; background: linear-gradient(90deg, var(--wa), var(--accent-link)); transform: scaleX(0); transform-origin: right; pointer-events: none; }
+.top { transition: box-shadow .3s; }
+.top.scrolled { box-shadow: 0 6px 24px rgba(0, 0, 0, .08); }
+
+/* hero entrance: copy rises in, one line after the other */
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+.motion .hero-copy > *, .motion .pro-hero .wrap > * { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+.motion .hero-copy > :nth-child(2), .motion .pro-hero .wrap > :nth-child(2) { animation-delay: .08s; }
+.motion .hero-copy > :nth-child(3), .motion .pro-hero .wrap > :nth-child(3) { animation-delay: .18s; }
+.motion .hero-copy > :nth-child(4), .motion .pro-hero .wrap > :nth-child(4) { animation-delay: .28s; }
+.motion .hero-copy > :nth-child(5), .motion .pro-hero .wrap > :nth-child(5) { animation-delay: .38s; }
+.motion .hero-copy > :nth-child(6), .motion .pro-hero .wrap > :nth-child(6) { animation-delay: .46s; }
+
+/* "כל יום": a highlighter stroke draws in under the words */
+.hero .mark { background: linear-gradient(transparent 72%, color-mix(in srgb, var(--accent-link) 24%, transparent) 72%, color-mix(in srgb, var(--accent-link) 24%, transparent) 90%, transparent 90%) no-repeat right / 100% 100%; padding-inline: 2px; }
+.motion .hero .mark { background-size: 0 100%; animation: mark-in .9s .65s cubic-bezier(.6, 0, .2, 1) forwards; }
+@keyframes mark-in { to { background-size: 100% 100%; } }
+
+/* hero phone: glowing aura, float, and pointer tilt */
+.hero-art { position: relative; isolation: isolate; perspective: 1100px; }
+.hero-art::before { content: ""; position: absolute; z-index: -1; width: min(420px, 110%); aspect-ratio: 1; border-radius: 50%; background: conic-gradient(from 0deg, #0071e3, #22c55e, #7c3aed, #0071e3); filter: blur(70px); opacity: .32; animation: aura 14s linear infinite; }
+@keyframes aura { to { transform: rotate(1turn); } }
+.hero .phone { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease-out, box-shadow .3s; transform-style: preserve-3d; }
+.motion .hero .phone { animation: phone-in 1s .2s cubic-bezier(.2, .7, .2, 1) both, float 6s 1.2s ease-in-out infinite; }
+@keyframes phone-in { from { opacity: 0; translate: 0 40px; scale: .94; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+.hero .phone:hover { box-shadow: 0 40px 90px rgba(0, 113, 227, .3); }
+.hero .phone .reel-play { animation: play-pulse 2.4s ease-out infinite; }
+@keyframes play-pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .45); } 80%, 100% { box-shadow: 0 0 0 18px rgba(255, 255, 255, 0); } }
+.hero .phone .live::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-inline-end: 6px; border-radius: 50%; background: #ef4444; vertical-align: 1px; animation: blink 1.6s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: .25; } }
+
+/* everyday-problems ticker under the hero */
+.ticker { margin-top: 56px; overflow: hidden; }
+.ticker-track { display: flex; width: max-content; animation: ticker 40s linear infinite; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+.ticker-mask { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker-track > span { flex: none; margin-inline-end: 12px; padding: 9px 18px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--bg-alt); color: var(--text); font-size: 15px; font-weight: 500; white-space: nowrap; }
+.ticker-track span b { color: var(--accent-link); font-weight: 700; margin-inline-end: 4px; }
+@keyframes ticker { to { transform: translateX(50%); } }
+
+/* scroll reveal */
+.motion .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.2, .7, .2, 1) var(--d, 0ms), transform .7s cubic-bezier(.2, .7, .2, 1) var(--d, 0ms); }
+.motion .reveal.in { opacity: 1; transform: none; }
+
+/* cards lift on hover */
+.reel-thumb { transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.reel:hover .reel-thumb { transform: translateY(-6px); box-shadow: 0 22px 44px rgba(0, 0, 0, .22); }
+.person, .card, .track-card, .offer > div { transition: transform .3s, box-shadow .3s; }
+.person:hover, .card:not(.vid):hover, .track-card:hover { box-shadow: 0 14px 34px rgba(0, 0, 0, .09); }
+.btn-primary, .btn-wa { position: relative; }
+.btn-primary:hover, .btn-wa:hover { transform: translateY(-1px); }
+
+/* WhatsApp join button: soft ring that invites a tap */
+.community-cta .btn-wa::after { content: ""; position: absolute; inset: 0; border-radius: inherit; animation: wa-ring 2.6s ease-out infinite; pointer-events: none; }
+@keyframes wa-ring { 0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, .5); } 70%, 100% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); } }
+
+@media (max-width: 820px) {
+  .hero-art::before { width: 320px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { transition: none !important; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .hero .mark { background-size: 100% 100%; }
+  .ticker-track { flex-wrap: wrap; justify-content: center; row-gap: 10px; width: auto; padding-inline: 22px; }
+  .ticker-track [aria-hidden] { display: none; }
 }
