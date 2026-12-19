@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>הרצאות וסדנאות AI לארגונים | AI קל</title>
-<meta name="description" content="הרצאות מעשיות, סדנאות חצי-יום ובניית סוכני AI בפרודקשן לארגונים וצוותים — עם דניאל נחמן וניר שרון.">
+<meta name="description" content="הרצאות וסדנאות AI עם דניאל נחמן וניר שרון. לעסקים ולצוותי פיתוח, מעבודה בלי קוד ועד לקונטקסט ארגוני, מערכות מרובות סוכנים, הערכת ביצועים וניטור.">
 <link rel="canonical" href="https://nsharandroidnstudio.github.io/production-ai-site/he.html">
 <link rel="alternate" hreflang="he" href="https://nsharandroidnstudio.github.io/production-ai-site/he.html">
 <link rel="alternate" type="text/plain" href="https://nsharandroidnstudio.github.io/production-ai-site/llms.txt" title="llms.txt">
@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="הרצאות, סדנאות ובניית סוכני AI בהתאמה אישית עם דניאל נחמן וניר שרון.">
 <meta name="twitter:image" content="https://nsharandroidnstudio.github.io/production-ai-site/img/ai-kal-studio-cover.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0e1220" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="img/ai-kal-mark.svg" type="image/svg+xml">
 <link rel="icon" href="img/ai-kal-logo-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="img/ai-kal-logo-512.png">
@@ -67,6 +67,10 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
   <path id="icon-target" d="M21 11a9 9 0 1 1-8-8m3.9 9a5 5 0 1 1-5-5m0 5L17 7m0 0V4l4-3v3h3l-4 3Z"/>
   <path id="icon-shield" d="M12 2Q17 5 21 5v5c0 6-3.5 9-9 12-5.5-3-9-6-9-12V5q4 0 9-3Zm-4 10 3 3 5-6"/>
   <path id="icon-plug" d="m12 7 5 5m-2-2 5-5m-9 3 5 5-4 4c-4 4-9-1-5-5ZM7 17l-4 4M15 4l5 5"/>
+  <path id="icon-agents" d="M9 2h6v6H9zM2 16h6v6H2zm14 0h6v6h-6zM12 8v4m-7 4v-4h14v4"/>
+  <path id="icon-context" d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm14-1v8m-4-4h8"/>
+  <path id="icon-search" d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6M7 8h6m-6 4h3"/>
+  <path id="icon-branch" d="M8 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM6 7v10m2 2a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm10-5V9q0-4-4-4h-2m3-3-3 3 3 3m5 9a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/>
   <path id="icon-db" d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0m0 0v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0"/>
   <path id="icon-mail" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM2 6l10 7L22 6"/>
   <path id="icon-close" d="m6 6 12 12M6 18 18 6"/>
@@ -159,39 +163,57 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
       </div>
       <div class="courses" id="technical">
         <article>
+          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-context"/></svg><span>הרצאה או סדנה</span></div>
+          <h3>בניית שכבת קונטקסט ארגונית</h3>
+          <p>צוותי המכירות והכספים מגדירים אחרת ״לקוח פעיל״. נבנה שכבת קונטקסט שמקשרת כל הגדרה למקור נתונים ומספקת לסוכן מידע לפי המשימה והרשאות המשתמש.</p>
+          <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-agents"/></svg><span>הרצאה או סדנה</span></div>
+          <h3>מערכות מרובות סוכנים</h3>
+          <p>מתי סוכן אחד מספיק? נבנה תהליך להחזר כספי ונבחן מתי לבחור בקריאת <bdi>API</bdi> ישירה, מתי לחבר כלים דרך <bdi>MCP</bdi> ומתי להעביר משימה לסוכן אחר דרך <bdi>A2A</bdi>.</p>
+          <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-chart"/></svg><span>הרצאה או סדנה</span></div>
+          <h3>הערכת ביצועים וניטור סוכנים</h3>
+          <p>הסוכן דיווח שהלקוח זוכה. האם הזיכוי בוצע? נשווה גרסאות בעזרת בדיקות תוצאה (<bdi>Evals</bdi>). בפרודקשן ננטר שיעורי הצלחה, עלות וזמן תגובה ונאתר כשלים בעזרת <bdi>Tracing</bdi>.</p>
+          <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </article>
+        <article>
           <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-code"/></svg><span>סדנה מעשית</span></div>
           <h3>בונים סוכן AI ראשון</h3>
-          <p>נבנה סוכן שמפעיל כלים, מקבל החלטות ומחזיר פלט מובנה. נתרגל את לולאת הבקרה ב־<bdi>AWS Bedrock</bdi>.</p>
+          <p>נבנה סוכן ב־<bdi>AWS Bedrock</bdi> שמקבל משימה, בוחר כלי ומחזיר תשובה במבנה קבוע. נגדיר מתי לנסות שוב ומתי לעצור ולבקש עזרה.</p>
           <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         </article>
         <article>
           <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-plug"/></svg><span>הרצאה או סדנה</span></div>
-          <h3>חיבור למערכות ארגוניות עם MCP</h3>
-          <p>נגדיר כלים בעזרת <bdi>Model Context Protocol</bdi> ונראה איך התיאור וההרשאות משפיעים על בחירת הכלי.</p>
+          <h3>חיבור מערכות ארגוניות עם <bdi>MCP</bdi></h3>
+          <p>נגדיר כלים לקריאה ולעדכון של נתוני לקוח בשרת <bdi>MCP</bdi>. נבדוק איך תיאור הכלי משפיע על הבחירה של הסוכן ואיפה אוכפים את הרשאות המשתמש.</p>
           <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         </article>
         <article>
-          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-layers"/></svg><span>סדנה מעשית</span></div>
+          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"/></svg><span>סדנה מעשית</span></div>
           <h3>חיפוש וזיכרון עם <bdi>Agentic RAG</bdi></h3>
-          <p>נחבר סוכן למאגר ידע, נשלב זיכרון קצר וארוך טווח ונמדוד אם הסוכן מצא את המסמכים הנכונים.</p>
+          <p>נבנה סוכן שמחפש תשובות בנהלים ארגוניים. נחליט מה לשמור בזיכרון ומתי לחפש מחדש, ונמדוד אם הסוכן מצא את הגרסה הנכונה של הנוהל.</p>
           <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         </article>
         <article>
           <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-db"/></svg><span>סדנה מעשית</span></div>
           <h3>שאלות על נתונים עם <bdi>Text-to-SQL</bdi></h3>
-          <p>נבנה סוכן שמתרגם שאלות לשאילתות, מגביל גישה לפי הרשאות ובודק את התוצאות מול נתוני המקור.</p>
+          <p>נבנה סוכן שמתרגם שאלות עסקיות לשאילתות. נבדוק אם הוא בחר את הטבלאות הנכונות, כיבד הרשאות וחישב את המדד לפי ההגדרה העסקית.</p>
           <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         </article>
         <article>
           <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-shield"/></svg><span>הרצאה עם הדגמה</span></div>
           <h3>אבטחת סוכנים ו־<bdi>Prompt Injection</bdi></h3>
-          <p>נראה איך הוראה סמויה במסמך משנה את התנהגות הסוכן ואיך מגבילים את הפעולות שהוא רשאי לבצע.</p>
+          <p>נראה איך הוראה סמויה במסמך משפיעה על סוכן. נגדיר אילו פעולות מותר לו לבצע, מתי נדרש אישור אנושי ואיך בודקים שההגנות עובדות.</p>
           <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         </article>
         <article>
-          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-chart"/></svg><span>הרצאה או סדנה</span></div>
-          <h3>מניסוי למוצר שעובד בפרודקשן</h3>
-          <p>נגדיר בדיקות איכות לסוכן, נאתר כשלים בעזרת <bdi>Tracing</bdi> ונבחן איך משלבים סוכני קוד בעבודת הפיתוח.</p>
+          <div class="course-meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-branch"/></svg><span>הרצאה או סדנה</span></div>
+          <h3>סוכני קוד בדרך לפרודקשן</h3>
+          <p>נלווה שינוי בקוד מהגדרת המשימה ועד לאישור המיזוג. נגדיר מה הסוכן יכול לשנות, אילו בדיקות ירוצו אוטומטית ומה נשאר לביקורת של מפתח.</p>
           <a href="#contact" data-course>לתיאום מפגש <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         </article>
       </div>
@@ -276,7 +298,7 @@ src="https://www.facebook.com/tr?id=1754453599580702&ev=PageView&noscript=1"
           </a>
           <div>
             <h3>AI קל לארגונים</h3>
-            <p>כל ההרצאות והסדנאות בשני עמודים שאפשר להעביר לצוות.</p>
+            <p>סקירה של המסלולים בשני עמודים שאפשר להעביר לצוות.</p>
             <a href="ai-kal-workshops.pdf" target="_blank" rel="noopener" data-brochure>לצפייה בברושור <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
             <a href="ai-kal-workshops.pdf" download><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-download"/></svg> הורדת PDF</a>
           </div>

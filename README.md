@@ -33,15 +33,15 @@ python3 -m http.server 8080
 
 ## Brand
 
-AI קל (AI Kal) uses an Apple-inspired design system across `index.html`, `he.html` and `privacy.html`, driven by the tokens at the top of `styles.css`. The homepage and workshop page use Heebo and an indigo accent. Light is the default; dark follows `prefers-color-scheme`.
+AI קל (AI Kal) uses an Apple-inspired design system across `index.html`, `he.html` and `privacy.html`, driven by the tokens at the top of `styles.css`. All pages use Heebo, an indigo accent and the same animated background. Dark mode follows `prefers-color-scheme`.
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| background | `#ffffff` | `#000000` | page and alternate sections |
-| surface | `#f5f5f7` | `#161617` | alternate sections, cards |
-| text | `#1d1d1f` | `#f5f5f7` | body and headings |
-| secondary text | `#6e6e73` | `#a1a1a6` | captions, descriptions |
-| accent | `#0071e3` | `#0071e3` | buttons (white text) |
-| link | `#0066cc` | `#2997ff` | links and highlighted words |
+| background | `#ffffff` | `#0e1220` | page |
+| surface | `#f6f7fd` | `#14192b` | alternate sections |
+| text | `#101731` | `#f6f7ff` | body and headings |
+| secondary text | `#505a73` | `#c0c8de` | captions, descriptions |
+| accent | `#4b46ed` | `#4b46ed` | selected tabs |
+| link | `#443eda` | `#acaaff` | links and highlighted words |
 
-Every text and background pair meets WCAG AA (4.5:1) in both modes. Fonts: the system stack (`-apple-system`, SF Pro, Segoe UI) with Heebo from Google Fonts as the Hebrew fallback. The logo is `img/ai-kal-logo-512.png` (the header mark is `img/ai-kal-mark.svg`, also the favicon). Visitor counts use Umami Cloud (cookieless); the script tag is in each page's `<head>`.
+The shared typeface is Heebo with Arial as the fallback. The logo is `img/ai-kal-logo-512.png` (the header mark is `img/ai-kal-mark.svg`, also the favicon). Visitor counts use Umami Cloud (cookieless); the script tag is in each page's `<head>`.

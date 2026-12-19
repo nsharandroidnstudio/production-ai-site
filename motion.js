@@ -1,17 +1,11 @@
-// AI קל site v3: living motion engine.
-// 1) Interactive Hero luminous particle & neural-filament canvas (pauses offscreen)
-// 2) Living AI Problem-to-Solution interactive stage with morphing themes & auto-cycle
-// 3) 3D perspective tilt + specular sheen on Reels gallery & Hero phone
-// 4) Cursor radial spotlight glow on cards + scroll-linked parallax on Studio Cover
-// 5) Scroll progress bar, staggered reveals, proof count-up & gentle magnetic CTAs
-// Respects prefers-reduced-motion cleanly.
+// Homepage demos, phone tilt, studio parallax and scroll reveals.
 (function () {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const root = document.documentElement;
   const header = document.querySelector('.top');
 
-  // 1. Scroll progress bar + header shadow + Studio cover parallax
+  // Scroll progress bar + header shadow + Studio cover parallax
   const bar = document.createElement('div');
   bar.className = 'scroll-progress';
   bar.setAttribute('aria-hidden', 'true');
@@ -42,7 +36,7 @@
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // 2. Living AI Demo Lab (works even with reduced motion — instant switch, no auto-cycle if reduced)
+  // Living AI Demo Lab (works even with reduced motion — instant switch, no auto-cycle if reduced)
   const labSection = document.querySelector('#lab');
   if (labSection) {
     const shell = labSection.querySelector('.lab-shell');
@@ -55,7 +49,6 @@
     const showScene = (idx, userTriggered) => {
       activeIdx = (idx + tabs.length) % tabs.length;
       const theme = tabs[activeIdx].dataset.theme || 'emerald';
-      labSection.setAttribute('data-theme', theme);
       tabs.forEach((t, i) => {
         const on = i === activeIdx;
         t.classList.toggle('active', on);
@@ -111,151 +104,7 @@
   if (reduce || !('IntersectionObserver' in window)) return;
   root.classList.add('motion');
 
-  // 3. Interactive Luminous Particle & Neural Field Canvas in Hero
-  const canvas = document.querySelector('.hero-canvas');
-  if (canvas && canvas.getContext) {
-    const ctx = canvas.getContext('2d');
-    const hero = canvas.parentElement;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const palette = [
-      [0, 113, 227],   // Apple blue
-      [124, 58, 237],  // Electric violet
-      [34, 197, 94],   // Emerald green
-      [56, 189, 248],  // Cyan glow
-    ];
-    let w = 0, h = 0, visible = true, rafId = 0;
-    const pointer = { x: -9999, y: -9999, active: false };
-    const count = window.innerWidth < 700 ? 22 : 42;
-    const nodes = [];
-
-    const resize = () => {
-      const rect = hero.getBoundingClientRect();
-      w = Math.max(rect.width, 320);
-      h = Math.max(rect.height, 420);
-      canvas.width = Math.round(w * dpr);
-      canvas.height = Math.round(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-    resize();
-    addEventListener('resize', resize, { passive: true });
-
-    for (let i = 0; i < count; i++) {
-      const c = palette[i % palette.length];
-      nodes.push({
-        x: Math.random() * w,
-        y: Math.random() * h,
-        vx: (Math.random() - 0.5) * 0.45,
-        vy: (Math.random() - 0.5) * 0.45,
-        r: 2.2 + Math.random() * 3.4,
-        glow: 18 + Math.random() * 28,
-        c,
-        phase: Math.random() * Math.PI * 2,
-      });
-    }
-
-    if (finePointer) {
-      hero.addEventListener('pointermove', (e) => {
-        const rect = hero.getBoundingClientRect();
-        pointer.x = e.clientX - rect.left;
-        pointer.y = e.clientY - rect.top;
-        pointer.active = true;
-      }, { passive: true });
-      hero.addEventListener('pointerleave', () => { pointer.active = false; });
-    }
-
-    const darkMql = window.matchMedia('(prefers-color-scheme: dark)');
-    const draw = (t) => {
-      if (!visible) { rafId = 0; return; }
-      ctx.clearRect(0, 0, w, h);
-      const isDark = darkMql.matches;
-      const linkDist = window.innerWidth < 700 ? 110 : 145;
-
-      for (let i = 0; i < nodes.length; i++) {
-        const n = nodes[i];
-        n.x += n.vx;
-        n.y += n.vy;
-        if (n.x < -30) n.x = w + 30; else if (n.x > w + 30) n.x = -30;
-        if (n.y < -30) n.y = h + 30; else if (n.y > h + 30) n.y = -30;
-
-        if (pointer.active) {
-          const dx = pointer.x - n.x;
-          const dy = pointer.y - n.y;
-          const dist = Math.hypot(dx, dy);
-          if (dist < 180 && dist > 1) {
-            const force = (1 - dist / 180) * 0.035;
-            n.vx += (dx / dist) * force;
-            n.vy += (dy / dist) * force;
-          }
-        }
-        // Gentle velocity damping
-        n.vx *= 0.992;
-        n.vy *= 0.992;
-        if (Math.hypot(n.vx, n.vy) < 0.14) {
-          n.vx += (Math.random() - 0.5) * 0.04;
-          n.vy += (Math.random() - 0.5) * 0.04;
-        }
-      }
-
-      // Connect nearby luminous filaments
-      ctx.lineWidth = 1;
-      for (let i = 0; i < nodes.length; i++) {
-        const a = nodes[i];
-        for (let j = i + 1; j < nodes.length; j++) {
-          const b = nodes[j];
-          const d = Math.hypot(a.x - b.x, a.y - b.y);
-          if (d < linkDist) {
-            const alpha = (1 - d / linkDist) * (isDark ? 0.24 : 0.16);
-            ctx.strokeStyle = `rgba(${a.c[0]}, ${a.c[1]}, ${a.c[2]}, ${alpha.toFixed(3)})`;
-            ctx.beginPath();
-            ctx.moveTo(a.x, a.y);
-            ctx.lineTo(b.x, b.y);
-            ctx.stroke();
-          }
-        }
-        if (pointer.active) {
-          const dp = Math.hypot(a.x - pointer.x, a.y - pointer.y);
-          if (dp < 175) {
-            const alpha = (1 - dp / 175) * (isDark ? 0.36 : 0.24);
-            ctx.strokeStyle = `rgba(${a.c[0]}, ${a.c[1]}, ${a.c[2]}, ${alpha.toFixed(3)})`;
-            ctx.beginPath();
-            ctx.moveTo(a.x, a.y);
-            ctx.lineTo(pointer.x, pointer.y);
-            ctx.stroke();
-          }
-        }
-      }
-
-      // Draw soft glowing light orbs
-      for (let i = 0; i < nodes.length; i++) {
-        const n = nodes[i];
-        const pulse = 0.8 + 0.2 * Math.sin(t * 0.0018 + n.phase);
-        const rad = n.glow * pulse;
-        const grad = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, rad);
-        const coreA = isDark ? 0.42 : 0.25;
-        grad.addColorStop(0, `rgba(${n.c[0]}, ${n.c[1]}, ${n.c[2]}, ${coreA})`);
-        grad.addColorStop(1, `rgba(${n.c[0]}, ${n.c[1]}, ${n.c[2]}, 0)`);
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.arc(n.x, n.y, rad, 0, Math.PI * 2);
-        ctx.fill();
-
-        ctx.fillStyle = `rgba(${n.c[0]}, ${n.c[1]}, ${n.c[2]}, ${isDark ? 0.78 : 0.55})`;
-        ctx.beginPath();
-        ctx.arc(n.x, n.y, n.r * pulse, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      rafId = requestAnimationFrame(draw);
-    };
-
-    const visIO = new IntersectionObserver((entries) => {
-      visible = entries[0].isIntersecting;
-      if (visible && !rafId) rafId = requestAnimationFrame(draw);
-    }, { threshold: 0.01 });
-    visIO.observe(hero);
-    rafId = requestAnimationFrame(draw);
-  }
-
-  // 4. Staggered scroll reveals
+  // Staggered scroll reveals
   const targets = document.querySelectorAll(
     'main > section:not(.hero) .sec-head, .lab-shell, .studio-frame, .reel, .reels-note, .community-box, .person, .offer > div, .orgs-more, .contact, .card, .track-card'
   );
@@ -275,7 +124,7 @@
   );
   targets.forEach((el) => io.observe(el));
 
-  // 5. Proof numbers count-up
+  // Proof numbers count-up
   const nums = document.querySelectorAll('.proof-strip b');
   const countIO = new IntersectionObserver((entries) => entries.forEach((e) => {
     if (!e.isIntersecting) return;
@@ -298,7 +147,7 @@
   }), { threshold: 0.6 });
   nums.forEach((n) => countIO.observe(n));
 
-  // 6. Desktop-only interactive pointer physics: Hero phone 3D tilt, Reels 3D gallery, Card spotlight, Magnetic CTAs
+  // Desktop-only interactive pointer physics: Hero phone 3D tilt, Reels 3D gallery, Card spotlight, Magnetic CTAs
   if (finePointer) {
     const art = document.querySelector('.hero-art');
     const phone = art && art.querySelector('.phone');
