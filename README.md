@@ -4,13 +4,15 @@ Practical Hebrew guides that show how everyday features in ChatGPT, Claude, Gemi
 
 **Live site:** https://nsharandroidnstudio.github.io/production-ai-site/
 
-This is a static HTML site on GitHub Pages. There is no build step and no custom domain in this repository. The homepage is Hebrew (`lang="he"` `dir="rtl"`). `app.js` only opens the mobile menu and copies email addresses — the content itself is in the HTML.
+This is a static HTML site on GitHub Pages. There is no build step and no custom domain in this repository. The homepage is Hebrew (`lang="he"` `dir="rtl"`). `app.js` handles the mobile menu, email copying and contact drafts — the content itself is in the HTML.
 
 ## Pages
 
-- [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — the top Reels, the founders with their backgrounds, follow links (Facebook, YouTube, Instagram), and a contact section for organizations.
+- [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — interactive demos, the founders with their backgrounds, follow links (Facebook, YouTube, Instagram), and a contact section for organizations.
 - [Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html) (`privacy.html`) — Hebrew and English on one page, including the internal kal publish app.
-- [Lectures and workshops](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — AI קל lectures and workshops: talk topics, the team's backgrounds, and five self-hosted explainer videos, which the homepage also links to.
+- [Lectures and workshops](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — Talks and workshops for business and technical teams, speaker profiles and three videos. The organization page adds workshops.css and workshops.js.
+
+When updating the [brochure](ai-kal-workshops.pdf), refresh both WebP previews in img/workshops-page-1.webp and img/workshops-page-2.webp. Check that the link on page two still covers the printed booking button.
 
 ## For crawlers and coding agents
 
@@ -31,7 +33,7 @@ python3 -m http.server 8080
 
 ## Brand
 
-AI קל (AI Kal) uses an Apple-inspired design system across `index.html`, `he.html` and `privacy.html`, driven by the tokens at the top of `styles.css`. Light is the default; dark follows `prefers-color-scheme`.
+AI קל (AI Kal) uses an Apple-inspired design system across `index.html`, `he.html` and `privacy.html`, driven by the tokens at the top of `styles.css`. The homepage and workshop page use Heebo and an indigo accent. Light is the default; dark follows `prefers-color-scheme`.
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
