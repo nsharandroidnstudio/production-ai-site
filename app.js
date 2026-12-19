@@ -136,4 +136,64 @@
       if (submitBtn) submitBtn.disabled = false;
     });
   });
+
+  // Fine strands of light behind the portrait. Let the wave settle, then respond to the pointer.
+  const canvas = document.querySelector('.waves');
+  const ctx = canvas?.getContext('2d');
+  if (ctx) {
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let phase = 0, target = 1.4, frame;
+    function paint() {
+      frame = 0;
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      const density = Math.min(devicePixelRatio, 2);
+      if (canvas.width !== Math.round(w * density) || canvas.height !== Math.round(h * density)) {
+        canvas.width = Math.round(w * density);
+        canvas.height = Math.round(h * density);
+        ctx.setTransform(density, 0, 0, density, 0, 0);
+      }
+      ctx.clearRect(0, 0, w, h);
+      const tint = ctx.createLinearGradient(0, 0, w, 0);
+      tint.addColorStop(0, '#6f43ff');
+      tint.addColorStop(.33, '#4773ff');
+      tint.addColorStop(.51, '#8168ff');
+      tint.addColorStop(.73, '#819fff40');
+      tint.addColorStop(1, '#4972ff');
+      ctx.strokeStyle = tint;
+      const offset = w <= 820 ? .34 : 0;
+      const wave = Math.sin(phase);
+      for (let i = 0; i < 66; i++) {
+        const t = i / 65;
+        const bend = Math.sin(t * Math.PI + phase);
+        const join = .71 + .23 * t + .04 * wave + offset * .4;
+        const slope = .42 - .39 * t;
+        ctx.beginPath();
+        ctx.moveTo(0, h * (.27 + offset + t * .39 + .06 * wave));
+        ctx.bezierCurveTo(
+          w * .2, h * (1.04 + bend * .24), w * .37, h * (join - slope),
+          w * .51, h * join
+        );
+        ctx.bezierCurveTo(
+          w * .65, h * (join + slope), w * .86, h * (.75 + .53 * t + .12 * bend),
+          w, h * (.68 + t * .17 - .09 * wave)
+        );
+        ctx.lineWidth = .85;
+        ctx.globalAlpha = .08 + .25 * Math.pow(Math.cos(t * Math.PI * 1.5 + .2 * wave), 4);
+        ctx.stroke();
+      }
+      if (!reduced.matches && Math.abs(target - phase) > .002) {
+        phase += (target - phase) * .03;
+        frame = requestAnimationFrame(paint);
+      }
+    }
+    function refresh() {
+      if (!frame) frame = requestAnimationFrame(paint);
+    }
+    canvas.parentElement.addEventListener('pointermove', event => {
+      if (event.pointerType !== 'mouse' || reduced.matches) return;
+      target = event.clientX / innerWidth * Math.PI;
+      refresh();
+    });
+    new ResizeObserver(refresh).observe(canvas);
+  }
 })();

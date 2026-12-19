@@ -17,7 +17,7 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 - [חמשת הרילז הכי נצפים (top Instagram Reels)](https://nsharandroidnstudio.github.io/production-ai-site/): The five most-viewed Reels from @kal.ai.4u with view counts (as of 2026-12-01), each linking to Instagram.
 - [מי אנחנו](https://nsharandroidnstudio.github.io/production-ai-site/#about): Daniel Nahman and Nir Sharon, with their backgrounds.
 - [עקבו אחרינו](https://nsharandroidnstudio.github.io/production-ai-site/#follow): Follow links for Facebook, YouTube, and Instagram.
-- [לארגונים ולקהילות](https://nsharandroidnstudio.github.io/production-ai-site/#orgs): 45–60 minute lecture, half-day hands-on workshop, and deeper workshops on AI agents, MCP, and RAG for technical teams.
+- [לארגונים ולקהילות](https://nsharandroidnstudio.github.io/production-ai-site/#orgs): 45–60 minute lecture, half-day hands-on workshop, and technical sessions on enterprise context, multi-agent systems, A2A, MCP, RAG, agent evaluation and monitoring.
 - [דברו איתנו](https://nsharandroidnstudio.github.io/production-ai-site/#contact): Email contact for groups or video-topic requests.
 
 ## YouTube

@@ -49,7 +49,7 @@ Primary follow buttons: Facebook (https://www.facebook.com/profile.php?id=615970
 מביאים את AI קל אליכם. לצוות, למתנ"ס, לבית הספר או לכנס. בשפה פשוטה, עם תרגול על בעיות אמיתיות.
 - הרצאה של 45 עד 60 דקות: מה AI יכול לעשות בשבילכם כבר מחר, עם דוגמאות מהחיים.
 - סדנה מעשית של חצי יום: כל משתתף יוצא עם כלים שעובדים לו, בטלפון שלו.
-- לצוותים טכניים: סדנאות עומק על סוכני AI, MCP ו-RAG, למי שבונה מוצרים.
+- לצוותים טכניים: קונטקסט ארגוני, מערכות מרובות סוכנים, בחירת פרוטוקולים, הערכת ביצועים וניטור בפרודקשן.
 
 ### Contact (https://nsharandroidnstudio.github.io/production-ai-site/#contact)
 בואו נדבר. ספרו לנו על הקבוצה שלכם, או על בעיה שתרצו שנפתור בסרטון.
@@ -82,7 +82,7 @@ Brochure (two pages, Hebrew): https://nsharandroidnstudio.github.io/production-a
 דניאל נחמן וניר שרון מעבירים הרצאות של 45 עד 60 דקות וסדנאות מעשיות של חצי יום. אפשר להזמין גם סדרת סדנאות למחלקה וליווי בפיתוח סוכני AI ובהטמעתם.
 
 - לצוותים עסקיים (https://nsharandroidnstudio.github.io/production-ai-site/he.html#business) — כלי AI בעבודה היומיומית, בניית כלים ואוטומציות ללא קוד, מדידת החזר על השקעה למנהלים ושימוש בטוח ואחראי ב־AI.
-- לצוותים טכניים (https://nsharandroidnstudio.github.io/production-ai-site/he.html#technical) — בניית סוכן ראשון, MCP, חיפוש וזיכרון עם Agentic RAG, סוכני Text-to-SQL, אבטחת סוכנים ו־Prompt Injection, בדיקות איכות ו־Tracing בפרודקשן.
+- לצוותים טכניים (https://nsharandroidnstudio.github.io/production-ai-site/he.html#technical) — בניית שכבת קונטקסט ארגונית, מערכות מרובות סוכנים ובחירת פרוטוקולים (MCP ו־A2A), הערכת ביצועים וניטור (Evals ו־Tracing), בניית סוכן ראשון, חיבור מערכות עם MCP, חיפוש וזיכרון עם Agentic RAG, סוכני Text-to-SQL, אבטחת סוכנים ו־Prompt Injection וסוכני קוד בפרודקשן.
 
 ### הסרטונים שלנו (https://nsharandroidnstudio.github.io/production-ai-site/he.html#videos)
 The self-hosted MP4 library includes the three examples on this page. The same channel also publishes on YouTube at https://www.youtube.com/@kal.ai.4u. Durations measured from the files in the repo:
