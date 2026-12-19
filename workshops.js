@@ -48,7 +48,10 @@ showTrack(tabs[courses.indexOf(entry)] || tabs[0]);
 window.addEventListener('hashchange', followTrack);
 // Restore direct links after the Hebrew web font has settled the layout.
 if (entry) {
+  // Prevent the browser's initial smooth scroll from racing the font adjustment.
+  document.documentElement.style.scrollBehavior = 'auto';
   document.fonts.ready.then(() => {
+    document.documentElement.style.removeProperty('scroll-behavior');
     if (location.hash !== '#' + entry.id) return;
     if (courses.includes(entry)) followTrack();
     else entry.scrollIntoView({ behavior: 'instant' });
