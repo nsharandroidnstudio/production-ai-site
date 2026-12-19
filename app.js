@@ -4,7 +4,7 @@
   // 1. הדביקו כאן את קישור ההזמנה לקבוצת הוואטסאפ השקטה שלכם (למשל https://chat.whatsapp.com/XXXX)
   const WHATSAPP_COMMUNITY_URL = 'https://chat.whatsapp.com/EZ8c7hQmsJVHEeCH7O7f2h?s=cl&p=i&iam=2';
   // 2. מספר הטלפון לפניות וואטסאפ ישירות (בפורמט בינלאומי בלי +, למשל 972501234567)
-  const WHATSAPP_DIRECT_PHONE = '972500000000';
+  const WHATSAPP_DIRECT_PHONE = '972544761241';
   // 3. אופציונלי (מומלץ): כתובת Formspree/Web3Forms לקבלת פניות ישירות למייל בלי לפתוח אפליקציית מייל
   //    למשל 'https://formspree.io/f/xxxxxxx'. אם נשאר ריק — הטופס פותח וואטסאפ/מייל מוכן עם פרטי הפנייה.
   const FORM_ENDPOINT = '';
@@ -46,15 +46,10 @@
 
   // Wire WhatsApp direct inquiry CTA buttons
   document.querySelectorAll('[data-wa-direct]').forEach((el) => {
-    const isConfigured = WHATSAPP_DIRECT_PHONE !== '972500000000';
     const text = encodeURIComponent('היי דניאל וניר, הגעתי דרך האתר של AI קל ואשמח לשמוע על הרצאה / סדנה!');
-    if (isConfigured) {
-      el.setAttribute('href', `https://wa.me/${WHATSAPP_DIRECT_PHONE}?text=${text}`);
-      el.setAttribute('target', '_blank');
-      el.setAttribute('rel', 'noopener');
-    } else {
-      el.setAttribute('href', `mailto:${FALLBACK_EMAILS}?subject=${encodeURIComponent('פנייה מהאתר - AI קל')}&body=${text}`);
-    }
+    el.setAttribute('href', `https://wa.me/${WHATSAPP_DIRECT_PHONE}?text=${text}`);
+    el.setAttribute('target', '_blank');
+    el.setAttribute('rel', 'noopener');
     el.addEventListener('click', () => track('Contact', { content_name: 'whatsapp_direct' }));
   });
 
@@ -81,10 +76,11 @@
 
   // Lead capture inquiry form (Formspree if configured, graceful WhatsApp/mailto fallback otherwise)
   document.querySelectorAll('.lead-form').forEach((form) => {
+    form.hidden = false;
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const status = form.querySelector('.form-status');
-      const submitBtn = form.querySelector('button[type="submit"]');
+      const submitBtn = e.submitter || form.querySelector('button[type="submit"]');
       const data = new FormData(form);
       const name = String(data.get('name') || '').trim();
       const contact = String(data.get('contact') || '').trim();
@@ -105,7 +101,7 @@
       }
       if (submitBtn) submitBtn.disabled = true;
 
-      if (FORM_ENDPOINT) {
+      if (FORM_ENDPOINT && !submitBtn.value) {
         try {
           const res = await fetch(FORM_ENDPOINT, {
             method: 'POST',
@@ -127,15 +123,15 @@
         return;
       }
 
-      // Fallback when FORM_ENDPOINT is not configured yet: open pre-filled WhatsApp (if phone set) or mailto
+      // A draft still requires the visitor to send the message in their chosen app.
       const summary = `שלום דניאל וניר,\nשם: ${name}\nטלפון/מייל: ${contact}\nנושא: ${topic}\nהודעה: ${message || 'אשמח לפרטים נוספים'}`;
       track('Contact', { content_name: topic || 'site_form_fallback' });
-      if (WHATSAPP_DIRECT_PHONE !== '972500000000') {
+      if (submitBtn.value === 'whatsapp') {
         window.open(`https://wa.me/${WHATSAPP_DIRECT_PHONE}?text=${encodeURIComponent(summary)}`, '_blank', 'noopener');
-        if (status) status.textContent = 'פתחנו לכם הודעת וואטסאפ מוכנה עם הפרטים!';
+        if (status) status.textContent = 'להשלמת הפנייה לחצו על שליחה בוואטסאפ.';
       } else {
         window.location.href = `mailto:${FALLBACK_EMAILS}?subject=${encodeURIComponent(`פנייה מאתר AI קל — ${topic}`)}&body=${encodeURIComponent(summary)}`;
-        if (status) status.textContent = 'פתחנו לכם טיוטת מייל מוכנה עם הפרטים!';
+        if (status) status.textContent = 'להשלמת הפנייה שלחו את הטיוטה באפליקציית המייל.';
       }
       if (submitBtn) submitBtn.disabled = false;
     });
