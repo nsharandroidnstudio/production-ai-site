@@ -29,6 +29,31 @@ a:hover .play { transform: scale(1.07); box-shadow: 0 0 0 7px #ffffff38; }
 .credentials p { color: var(--text-2); font-size: 15px; }
 .credentials strong { display: block; color: var(--text); font-size: 20px; font-weight: 700; }
 
+/* The top faces fade as the next layer lands, leaving the original outline. */
+.product-stack .plate { opacity: 0; fill: currentColor; fill-opacity: .2; }
+@media (prefers-reduced-motion: no-preference) {
+  .product-stack { overflow: visible; }
+  .product-stack g { transform-box: fill-box; transform-origin: center; }
+  .product-stack g:nth-child(2) { --delay: .4s; }
+  .product-stack g:nth-child(3) { --delay: .8s; }
+  .product-stack g, .product-stack .plate {
+    animation: stack-drop 5.4s var(--delay, 0s) both infinite;
+  }
+  .product-stack .plate { animation-name: stack-face; }
+  @keyframes stack-drop {
+    0% { opacity: 0; transform: translateY(-14px) scale(.72) rotate(-9deg); animation-timing-function: ease-in; }
+    6% { opacity: 1; transform: translateY(-5px); animation-timing-function: ease-out; }
+    9% { transform: translateY(.8px) scale(1.05, .91); }
+    12% { transform: translateY(-.55px); }
+    16%, 78% { opacity: 1; transform: none; }
+    87%, 100% { opacity: 0; transform: translateY(8px) scale(.72); }
+  }
+  @keyframes stack-face {
+    0%, 10% { opacity: 1; }
+    16%, 100% { opacity: 0; }
+  }
+}
+
 /* The anchor links also work as a plain catalog without JavaScript. */
 .pro main .catalog, .pro main #videos { background: var(--bg-alt); }
 .catalog-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
