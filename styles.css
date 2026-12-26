@@ -56,6 +56,15 @@ p { margin: 0; }
 .menu-btn { display: none; border: 0; width: 40px; height: 42px; padding: 9px; margin: 0; background: none; color: var(--text); cursor: pointer; }
 .menu-btn span, .menu-btn::before, .menu-btn::after { content: ""; display: block; height: 2px; background: currentColor; margin: 5px 0; }
 
+/* Five menu links still fit on one line on small laptops */
+.brand, .nav a, .top .btn { white-space: nowrap; }
+@media (min-width: 821px) and (max-width: 1000px) {
+  .nav { gap: clamp(9px, 1.7vw, 16px); font-size: 14px; }
+  .top .brand { font-size: 23px; }
+  .top .btn { padding-inline: 14px; font-size: 14px; }
+  .top .wrap { gap: 14px; }
+}
+
 /* buttons */
 .btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 12px 23px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--card); color: var(--text); font: 600 17px/1.2 var(--font); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s, transform .22s cubic-bezier(.2, .8, .2, 1), box-shadow .22s; }
 .btn:hover { background: var(--accent-soft); border-color: var(--accent-link); transform: translateY(-2px); text-decoration: none; }

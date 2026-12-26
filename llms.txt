@@ -9,6 +9,7 @@ Preferred entry points for agents: this file, [https://nsharandroidnstudio.githu
 ## Pages
 
 - [AI קל — homepage](https://nsharandroidnstudio.github.io/production-ai-site/): The top Instagram Reels, the founders, and lectures for organizations. Sections: reels, about, organizations, contact.
+- [העסק על אוטומט, קורס AI לבעלי עסקים](https://nsharandroidnstudio.github.io/production-ai-site/course.html): Hebrew video course for small business owners. 11 lessons of about 5 minutes, no code. 300 ILS, one payment. Registration is not open yet. [Purchase and cancellation terms](https://nsharandroidnstudio.github.io/production-ai-site/terms.html).
 - [מדיניות פרטיות / Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html): Privacy policy for the website and the internal kal publish app. Hebrew and English on one page.
 - [AI קל: הרצאות וסדנאות (he.html)](https://nsharandroidnstudio.github.io/production-ai-site/he.html): Talks and workshops for [business teams](https://nsharandroidnstudio.github.io/production-ai-site/he.html#business) and [technical teams](https://nsharandroidnstudio.github.io/production-ai-site/he.html#technical), with speaker profiles and three videos. [Two-page Hebrew brochure](https://nsharandroidnstudio.github.io/production-ai-site/ai-kal-workshops.pdf). [Book a 15-minute introductory call](https://nsharandroidnstudio.github.io/production-ai-site/he.html#contact).
 

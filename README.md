@@ -9,6 +9,7 @@ This is a static HTML site on GitHub Pages. There is no build step and no custom
 ## Pages
 
 - [Homepage](https://nsharandroidnstudio.github.io/production-ai-site/) (`index.html`) — interactive demos, the founders with their backgrounds, follow links (Facebook, YouTube, Instagram), and a contact section for organizations.
+- [Business course](https://nsharandroidnstudio.github.io/production-ai-site/course.html) (`course.html`): course page and checkout, with [terms](https://nsharandroidnstudio.github.io/production-ai-site/terms.html) (`terms.html`). Checkout stays closed until `course-config.js` is filled in. The payment script and its setup steps are in [`server/`](server/README.md).
 - [Privacy policy](https://nsharandroidnstudio.github.io/production-ai-site/privacy.html) (`privacy.html`) — Hebrew and English on one page, including the internal kal publish app.
 - [Lectures and workshops](https://nsharandroidnstudio.github.io/production-ai-site/he.html) (`he.html`) — Talks and workshops for business and technical teams, speaker profiles and three videos. The organization page adds workshops.css and workshops.js.
 
@@ -30,6 +31,8 @@ Open `index.html` in a browser, or from this folder run:
 ```bash
 python3 -m http.server 8080
 ```
+
+To click through a purchase with no real money, run `node tests/demo.mjs` and open http://localhost:8090/course.html. Run the payment tests with `node --test tests/server.test.mjs`.
 
 ## Brand
 

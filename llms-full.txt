@@ -119,3 +119,11 @@ The self-hosted MP4 library includes the three examples on this page. The same c
 nshar1999@gmail.com
 daniel.nahman@gmail.com
 Footer: © 2026 דניאל נחמן וניר שרון · AI קל
+
+---
+
+## Course: https://nsharandroidnstudio.github.io/production-ai-site/course.html
+
+Name: העסק על אוטומט, קורס AI לבעלי עסקים
+Hebrew video course for small business owners by Daniel Nahman and Nir Sharon. 11 lessons of about 5 minutes, no code. Topics include customer replies, price quotes, invoices, payment reminders, receipts and a monthly profit report. 300 ILS, one payment, no subscription. Some of the tools shown are paid and are not included. Lessons are watched in Google Drive with the buyer's Google account.
+Status: registration is not open yet. Terms: https://nsharandroidnstudio.github.io/production-ai-site/terms.html
